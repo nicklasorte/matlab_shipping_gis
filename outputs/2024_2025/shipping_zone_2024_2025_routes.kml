@@ -1333345,7 +1333345,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates> -73.93,45.305,0 -73.95,45.285,0 -73.95,45.275,0 -73.945,45.27,0 -73.92,45.295,0 -73.92,45.305,0 -73.895,45.33,0 -73.885,45.33,0 -73.875,45.34,0 -73.865,45.34,0 -73.855,45.35,0 -73.845,45.35,0 -73.84,45.355,0 -73.845,45.36,0 -73.865,45.36,0 -73.875,45.35,0 -73.885,45.35,0 -73.895,45.34,0 -73.905,45.34,0 -73.93,45.315,0 -73.93,45.305,0</coordinates>
+              <coordinates> -73.995,45.24,0 -74,45.24,0 -74,45.23,0 -73.985,45.23,0 -73.95,45.265,0 -73.955,45.27,0 -73.965,45.27,0 -73.995,45.24,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1333370,307 +1333370,7 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
-              <coordinates> -73.815,45.39,0 -73.84,45.365,0 -73.835,45.36,0 -73.825,45.36,0 -73.8,45.385,0 -73.805,45.39,0 -73.815,45.39,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 3</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.785,45.41,0 -73.8,45.395,0 -73.795,45.39,0 -73.785,45.39,0 -73.775,45.4,0 -73.715,45.4,0 -73.705,45.41,0 -73.665,45.41,0 -73.66,45.415,0 -73.665,45.42,0 -73.715,45.42,0 -73.725,45.41,0 -73.785,45.41,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 4</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.285,45.85,0 -73.29,45.845,0 -73.29,45.835,0 -73.285,45.83,0 -73.28,45.835,0 -73.28,45.845,0 -73.285,45.85,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 5</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.305,45.83,0 -73.31,45.825,0 -73.305,45.82,0 -73.3,45.825,0 -73.305,45.83,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 6</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.315,45.82,0 -73.32,45.815,0 -73.315,45.81,0 -73.31,45.815,0 -73.315,45.82,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 7</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.655,45.41,0 -73.66,45.405,0 -73.655,45.4,0 -73.525,45.4,0 -73.515,45.41,0 -73.505,45.41,0 -73.5,45.415,0 -73.5,45.475,0 -73.51,45.485,0 -73.51,45.505,0 -73.52,45.515,0 -73.52,45.545,0 -73.5,45.565,0 -73.5,45.605,0 -73.48,45.625,0 -73.48,45.635,0 -73.45,45.665,0 -73.45,45.685,0 -73.43,45.705,0 -73.43,45.715,0 -73.435,45.72,0 -73.46,45.695,0 -73.46,45.675,0 -73.49,45.645,0 -73.49,45.635,0 -73.51,45.615,0 -73.51,45.575,0 -73.515,45.57,0 -73.525,45.57,0 -73.53,45.565,0 -73.53,45.505,0 -73.52,45.495,0 -73.52,45.475,0 -73.51,45.465,0 -73.51,45.425,0 -73.515,45.42,0 -73.525,45.42,0 -73.535,45.41,0 -73.655,45.41,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 8</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.355,45.79,0 -73.36,45.785,0 -73.355,45.78,0 -73.35,45.785,0 -73.355,45.79,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 9</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.365,45.78,0 -73.37,45.775,0 -73.365,45.77,0 -73.36,45.775,0 -73.365,45.78,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 10</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.375,45.77,0 -73.385,45.77,0 -73.4,45.755,0 -73.395,45.75,0 -73.385,45.75,0 -73.37,45.765,0 -73.375,45.77,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 11</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.405,45.75,0 -73.41,45.745,0 -73.405,45.74,0 -73.4,45.745,0 -73.405,45.75,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 12</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.415,45.74,0 -73.42,45.735,0 -73.415,45.73,0 -73.41,45.735,0 -73.415,45.74,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 13</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.425,45.73,0 -73.43,45.725,0 -73.425,45.72,0 -73.42,45.725,0 -73.425,45.73,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </Placemark>
-      <Placemark>
-        <Snippet maxLines="0"> </Snippet>
-        <description>&lt;html&gt;&lt;table border="1"&gt;
-&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
-</description>
-        <name>Part 14</name>
-        <Style>
-          <LineStyle>
-            <color>ff000000</color>
-          </LineStyle>
-          <PolyStyle>
-            <color>591a54d9</color>
-            <fill>1</fill>
-            <outline>1</outline>
-          </PolyStyle>
-        </Style>
-        <Polygon>
-          <outerBoundaryIs>
-            <LinearRing>
-              <coordinates> -73.995,45.24,0 -74,45.24,0 -74,45.23,0 -73.985,45.23,0 -73.95,45.265,0 -73.955,45.27,0 -73.965,45.27,0 -73.995,45.24,0</coordinates>
+              <coordinates> -73.94,45.295,0 -73.95,45.285,0 -73.95,45.275,0 -73.945,45.27,0 -73.91,45.305,0 -73.91,45.315,0 -73.905,45.32,0 -73.895,45.32,0 -73.885,45.33,0 -73.875,45.33,0 -73.865,45.34,0 -73.855,45.34,0 -73.845,45.35,0 -73.835,45.35,0 -73.815,45.37,0 -73.805,45.37,0 -73.785,45.39,0 -73.775,45.39,0 -73.765,45.4,0 -73.705,45.4,0 -73.695,45.41,0 -73.675,45.41,0 -73.665,45.4,0 -73.655,45.4,0 -73.645,45.39,0 -73.625,45.39,0 -73.615,45.4,0 -73.515,45.4,0 -73.49,45.425,0 -73.49,45.465,0 -73.5,45.475,0 -73.5,45.485,0 -73.51,45.495,0 -73.51,45.515,0 -73.52,45.525,0 -73.52,45.535,0 -73.5,45.555,0 -73.5,45.565,0 -73.49,45.575,0 -73.49,45.615,0 -73.47,45.635,0 -73.47,45.645,0 -73.45,45.665,0 -73.45,45.675,0 -73.44,45.685,0 -73.44,45.695,0 -73.365,45.77,0 -73.355,45.77,0 -73.345,45.78,0 -73.335,45.78,0 -73.295,45.82,0 -73.285,45.82,0 -73.26,45.845,0 -73.26,45.855,0 -73.225,45.89,0 -73.215,45.89,0 -73.21,45.895,0 -73.21,45.925,0 -73.2,45.935,0 -73.2,45.945,0 -73.19,45.955,0 -73.19,45.965,0 -73.17,45.985,0 -73.17,45.995,0 -73.165,46,0 -73.195,46,0 -73.2,45.995,0 -73.2,45.985,0 -73.21,45.975,0 -73.21,45.965,0 -73.22,45.955,0 -73.22,45.915,0 -73.225,45.91,0 -73.235,45.91,0 -73.28,45.865,0 -73.28,45.855,0 -73.295,45.84,0 -73.305,45.84,0 -73.345,45.8,0 -73.355,45.8,0 -73.375,45.78,0 -73.385,45.78,0 -73.46,45.705,0 -73.46,45.685,0 -73.49,45.655,0 -73.49,45.645,0 -73.51,45.625,0 -73.51,45.595,0 -73.52,45.585,0 -73.52,45.575,0 -73.54,45.555,0 -73.54,45.545,0 -73.55,45.535,0 -73.55,45.515,0 -73.56,45.505,0 -73.56,45.495,0 -73.555,45.49,0 -73.545,45.49,0 -73.54,45.495,0 -73.54,45.505,0 -73.535,45.51,0 -73.53,45.505,0 -73.53,45.495,0 -73.52,45.485,0 -73.52,45.475,0 -73.51,45.465,0 -73.51,45.435,0 -73.525,45.42,0 -73.595,45.42,0 -73.605,45.41,0 -73.645,45.41,0 -73.655,45.42,0 -73.725,45.42,0 -73.735,45.41,0 -73.795,45.41,0 -73.825,45.38,0 -73.835,45.38,0 -73.855,45.36,0 -73.875,45.36,0 -73.885,45.35,0 -73.905,45.35,0 -73.93,45.325,0 -73.93,45.315,0 -73.94,45.305,0 -73.94,45.295,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
         </Polygon>
@@ -1358054,6 +1357754,134 @@
         </Polygon>
       </Placemark>
     </Folder>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Style>
+        <LineStyle>
+          <color>ff000000</color>
+        </LineStyle>
+        <PolyStyle>
+          <color>591a54d9</color>
+          <fill>1</fill>
+          <outline>1</outline>
+        </PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates> -73.005,46.08,0 -73,46.08,0 -73,46.1,0 -73.005,46.1,0 -73.015,46.09,0 -73.025,46.09,0 -73.035,46.08,0 -73.045,46.08,0 -73.055,46.07,0 -73.115,46.07,0 -73.125,46.06,0 -73.155,46.06,0 -73.18,46.035,0 -73.18,46.015,0 -73.195,46,0 -73.165,46,0 -73.16,46.005,0 -73.16,46.025,0 -73.145,46.04,0 -73.115,46.04,0 -73.105,46.05,0 -73.055,46.05,0 -73.045,46.06,0 -73.025,46.06,0 -73.005,46.08,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Style>
+        <LineStyle>
+          <color>ff000000</color>
+        </LineStyle>
+        <PolyStyle>
+          <color>591a54d9</color>
+          <fill>1</fill>
+          <outline>1</outline>
+        </PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates> -72.995,46.1,0 -73,46.1,0 -73,46.08,0 -72.995,46.08,0 -72.985,46.09,0 -72.975,46.09,0 -72.95,46.115,0 -72.95,46.125,0 -72.94,46.135,0 -72.94,46.145,0 -72.915,46.17,0 -72.905,46.17,0 -72.895,46.18,0 -72.885,46.18,0 -72.875,46.19,0 -72.845,46.19,0 -72.835,46.2,0 -72.815,46.2,0 -72.805,46.21,0 -72.795,46.21,0 -72.785,46.22,0 -72.765,46.22,0 -72.755,46.23,0 -72.745,46.23,0 -72.735,46.24,0 -72.725,46.24,0 -72.715,46.25,0 -72.695,46.25,0 -72.685,46.26,0 -72.675,46.25,0 -72.645,46.25,0 -72.635,46.26,0 -72.625,46.26,0 -72.615,46.27,0 -72.605,46.27,0 -72.595,46.28,0 -72.575,46.28,0 -72.525,46.33,0 -72.515,46.33,0 -72.485,46.36,0 -72.475,46.36,0 -72.465,46.37,0 -72.435,46.37,0 -72.425,46.38,0 -72.415,46.38,0 -72.405,46.39,0 -72.375,46.39,0 -72.37,46.395,0 -72.37,46.405,0 -72.355,46.42,0 -72.345,46.42,0 -72.335,46.43,0 -72.265,46.43,0 -72.24,46.455,0 -72.24,46.465,0 -72.23,46.475,0 -72.23,46.485,0 -72.195,46.52,0 -72.175,46.52,0 -72.155,46.54,0 -72.145,46.54,0 -72.135,46.55,0 -72.125,46.55,0 -72.115,46.56,0 -72.045,46.56,0 -72.035,46.57,0 -72.025,46.57,0 -72.015,46.58,0 -72,46.58,0 -72,46.605,0 -72.005,46.6,0 -72.015,46.6,0 -72.025,46.59,0 -72.035,46.59,0 -72.045,46.58,0 -72.065,46.58,0 -72.075,46.57,0 -72.145,46.57,0 -72.165,46.55,0 -72.175,46.55,0 -72.185,46.54,0 -72.195,46.54,0 -72.205,46.53,0 -72.215,46.53,0 -72.24,46.505,0 -72.24,46.495,0 -72.25,46.485,0 -72.25,46.475,0 -72.275,46.45,0 -72.335,46.45,0 -72.345,46.44,0 -72.365,46.44,0 -72.385,46.42,0 -72.395,46.42,0 -72.405,46.41,0 -72.415,46.41,0 -72.435,46.39,0 -72.465,46.39,0 -72.475,46.38,0 -72.495,46.38,0 -72.525,46.35,0 -72.545,46.35,0 -72.56,46.335,0 -72.56,46.325,0 -72.575,46.31,0 -72.585,46.31,0 -72.595,46.3,0 -72.605,46.3,0 -72.625,46.28,0 -72.635,46.28,0 -72.645,46.27,0 -72.725,46.27,0 -72.735,46.26,0 -72.745,46.26,0 -72.755,46.25,0 -72.765,46.25,0 -72.775,46.24,0 -72.785,46.24,0 -72.795,46.23,0 -72.805,46.23,0 -72.815,46.22,0 -72.835,46.22,0 -72.845,46.21,0 -72.875,46.21,0 -72.885,46.2,0 -72.905,46.2,0 -72.915,46.19,0 -72.925,46.19,0 -72.96,46.155,0 -72.96,46.135,0 -72.995,46.1,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Style>
+        <LineStyle>
+          <color>ff000000</color>
+        </LineStyle>
+        <PolyStyle>
+          <color>591a54d9</color>
+          <fill>1</fill>
+          <outline>1</outline>
+        </PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates> -71.985,46.62,0 -72,46.605,0 -72,46.58,0 -71.995,46.58,0 -71.975,46.6,0 -71.965,46.6,0 -71.955,46.61,0 -71.945,46.61,0 -71.935,46.62,0 -71.925,46.62,0 -71.905,46.64,0 -71.895,46.64,0 -71.865,46.67,0 -71.845,46.67,0 -71.835,46.66,0 -71.815,46.66,0 -71.805,46.65,0 -71.785,46.65,0 -71.775,46.64,0 -71.755,46.64,0 -71.745,46.63,0 -71.685,46.63,0 -71.675,46.64,0 -71.645,46.64,0 -71.635,46.65,0 -71.615,46.65,0 -71.605,46.66,0 -71.585,46.66,0 -71.575,46.67,0 -71.555,46.67,0 -71.545,46.68,0 -71.535,46.68,0 -71.525,46.69,0 -71.505,46.69,0 -71.495,46.7,0 -71.445,46.7,0 -71.435,46.71,0 -71.355,46.71,0 -71.345,46.72,0 -71.335,46.72,0 -71.325,46.73,0 -71.295,46.73,0 -71.285,46.74,0 -71.265,46.74,0 -71.255,46.75,0 -71.245,46.75,0 -71.235,46.76,0 -71.225,46.76,0 -71.185,46.8,0 -71.175,46.8,0 -71.17,46.805,0 -71.17,46.815,0 -71.165,46.82,0 -71.155,46.81,0 -71.145,46.82,0 -71.125,46.82,0 -71.115,46.81,0 -71.105,46.82,0 -71.095,46.82,0 -71.085,46.81,0 -71.075,46.82,0 -71.065,46.82,0 -71.055,46.83,0 -71.005,46.83,0 -71,46.835,0 -71,46.88,0 -71.005,46.88,0 -71.025,46.86,0 -71.035,46.87,0 -71.045,46.86,0 -71.085,46.86,0 -71.095,46.85,0 -71.105,46.86,0 -71.155,46.86,0 -71.165,46.85,0 -71.185,46.85,0 -71.195,46.84,0 -71.205,46.84,0 -71.22,46.825,0 -71.22,46.805,0 -71.255,46.77,0 -71.265,46.77,0 -71.275,46.76,0 -71.285,46.76,0 -71.295,46.75,0 -71.335,46.75,0 -71.345,46.74,0 -71.365,46.74,0 -71.375,46.73,0 -71.415,46.73,0 -71.425,46.72,0 -71.485,46.72,0 -71.495,46.71,0 -71.535,46.71,0 -71.545,46.7,0 -71.555,46.7,0 -71.565,46.69,0 -71.575,46.69,0 -71.585,46.68,0 -71.615,46.68,0 -71.625,46.67,0 -71.635,46.67,0 -71.645,46.66,0 -71.675,46.66,0 -71.685,46.65,0 -71.745,46.65,0 -71.755,46.66,0 -71.765,46.66,0 -71.775,46.67,0 -71.795,46.67,0 -71.805,46.68,0 -71.825,46.68,0 -71.835,46.69,0 -71.875,46.69,0 -71.885,46.68,0 -71.895,46.68,0 -71.935,46.64,0 -71.945,46.64,0 -71.955,46.63,0 -71.965,46.63,0 -71.975,46.62,0 -71.985,46.62,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -70.995,46.88,0 -71,46.88,0 -71,46.835,0 -70.995,46.84,0 -70.975,46.84,0 -70.965,46.85,0 -70.955,46.85,0 -70.945,46.86,0 -70.935,46.86,0 -70.925,46.87,0 -70.915,46.87,0 -70.905,46.88,0 -70.895,46.88,0 -70.89,46.885,0 -70.89,46.895,0 -70.885,46.9,0 -70.875,46.89,0 -70.87,46.895,0 -70.87,46.905,0 -70.855,46.92,0 -70.845,46.92,0 -70.83,46.935,0 -70.83,46.945,0 -70.815,46.96,0 -70.805,46.96,0 -70.8,46.965,0 -70.8,46.975,0 -70.79,46.985,0 -70.79,46.995,0 -70.785,47,0 -70.825,47,0 -70.845,46.98,0 -70.855,46.98,0 -70.86,46.975,0 -70.86,46.965,0 -70.865,46.96,0 -70.875,46.96,0 -70.89,46.945,0 -70.89,46.935,0 -70.895,46.93,0 -70.905,46.93,0 -70.925,46.91,0 -70.945,46.91,0 -70.955,46.9,0 -70.965,46.91,0 -70.97,46.905,0 -70.97,46.895,0 -70.975,46.89,0 -70.985,46.89,0 -70.995,46.88,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 2</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -70.77,46.995,0 -70.77,47,0 -70.785,47,0 -70.775,46.99,0 -70.77,46.995,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
     <Folder>
       <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
       <Placemark>
@@ -1380533,6 +1380361,117 @@
         <Polygon>
           <outerBoundaryIs>
             <LinearRing>
+              <coordinates> -70.005,47.59,0 -70,47.59,0 -70,47.71,0 -70.005,47.71,0 -70.015,47.7,0 -70.025,47.7,0 -70.03,47.695,0 -70.03,47.685,0 -70.035,47.68,0 -70.045,47.69,0 -70.05,47.685,0 -70.05,47.675,0 -70.055,47.67,0 -70.065,47.67,0 -70.075,47.66,0 -70.085,47.66,0 -70.105,47.64,0 -70.115,47.64,0 -70.125,47.63,0 -70.135,47.63,0 -70.15,47.615,0 -70.15,47.605,0 -70.155,47.6,0 -70.165,47.6,0 -70.18,47.585,0 -70.18,47.575,0 -70.205,47.55,0 -70.215,47.55,0 -70.22,47.545,0 -70.22,47.535,0 -70.21,47.525,0 -70.225,47.51,0 -70.235,47.51,0 -70.245,47.5,0 -70.255,47.5,0 -70.265,47.49,0 -70.285,47.49,0 -70.295,47.48,0 -70.305,47.48,0 -70.315,47.47,0 -70.345,47.47,0 -70.355,47.46,0 -70.375,47.46,0 -70.385,47.45,0 -70.395,47.45,0 -70.405,47.44,0 -70.415,47.45,0 -70.425,47.44,0 -70.445,47.44,0 -70.46,47.425,0 -70.46,47.415,0 -70.47,47.405,0 -70.47,47.395,0 -70.485,47.38,0 -70.495,47.38,0 -70.51,47.365,0 -70.51,47.355,0 -70.52,47.345,0 -70.52,47.335,0 -70.53,47.325,0 -70.53,47.315,0 -70.535,47.31,0 -70.545,47.32,0 -70.55,47.315,0 -70.55,47.305,0 -70.57,47.285,0 -70.57,47.275,0 -70.585,47.26,0 -70.595,47.26,0 -70.6,47.255,0 -70.6,47.245,0 -70.625,47.22,0 -70.635,47.22,0 -70.64,47.215,0 -70.64,47.205,0 -70.65,47.195,0 -70.65,47.185,0 -70.655,47.18,0 -70.665,47.18,0 -70.68,47.165,0 -70.68,47.155,0 -70.69,47.145,0 -70.69,47.135,0 -70.695,47.13,0 -70.705,47.14,0 -70.71,47.135,0 -70.71,47.125,0 -70.73,47.105,0 -70.73,47.095,0 -70.735,47.09,0 -70.745,47.09,0 -70.76,47.075,0 -70.76,47.065,0 -70.765,47.06,0 -70.775,47.06,0 -70.79,47.045,0 -70.79,47.035,0 -70.795,47.03,0 -70.805,47.03,0 -70.82,47.015,0 -70.82,47.005,0 -70.825,47,0 -70.77,47,0 -70.77,47.005,0 -70.76,47.015,0 -70.76,47.025,0 -70.755,47.03,0 -70.745,47.02,0 -70.74,47.025,0 -70.74,47.035,0 -70.72,47.055,0 -70.72,47.065,0 -70.715,47.07,0 -70.705,47.07,0 -70.69,47.085,0 -70.69,47.095,0 -70.675,47.11,0 -70.665,47.11,0 -70.66,47.115,0 -70.66,47.125,0 -70.65,47.135,0 -70.65,47.145,0 -70.645,47.15,0 -70.635,47.15,0 -70.615,47.17,0 -70.605,47.17,0 -70.585,47.19,0 -70.575,47.19,0 -70.57,47.195,0 -70.57,47.205,0 -70.555,47.22,0 -70.545,47.22,0 -70.54,47.225,0 -70.54,47.235,0 -70.53,47.245,0 -70.53,47.255,0 -70.525,47.26,0 -70.515,47.25,0 -70.51,47.255,0 -70.51,47.265,0 -70.505,47.27,0 -70.495,47.27,0 -70.475,47.29,0 -70.465,47.29,0 -70.455,47.3,0 -70.445,47.3,0 -70.43,47.315,0 -70.43,47.325,0 -70.425,47.33,0 -70.415,47.33,0 -70.395,47.35,0 -70.385,47.35,0 -70.375,47.36,0 -70.365,47.36,0 -70.355,47.37,0 -70.345,47.37,0 -70.34,47.375,0 -70.34,47.385,0 -70.325,47.4,0 -70.315,47.4,0 -70.305,47.41,0 -70.295,47.41,0 -70.285,47.42,0 -70.275,47.42,0 -70.265,47.43,0 -70.255,47.43,0 -70.245,47.44,0 -70.235,47.44,0 -70.225,47.45,0 -70.215,47.45,0 -70.205,47.46,0 -70.185,47.46,0 -70.165,47.48,0 -70.155,47.48,0 -70.145,47.49,0 -70.135,47.49,0 -70.125,47.5,0 -70.115,47.5,0 -70.095,47.52,0 -70.085,47.52,0 -70.075,47.53,0 -70.065,47.53,0 -70.06,47.535,0 -70.06,47.545,0 -70.055,47.55,0 -70.045,47.54,0 -70.04,47.545,0 -70.04,47.555,0 -70.025,47.57,0 -70.015,47.57,0 -70.01,47.575,0 -70.01,47.585,0 -70.005,47.59,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -70.365,47.42,0 -70.375,47.42,0 -70.385,47.41,0 -70.395,47.41,0 -70.405,47.4,0 -70.415,47.4,0 -70.42,47.395,0 -70.42,47.385,0 -70.415,47.38,0 -70.395,47.38,0 -70.39,47.385,0 -70.39,47.395,0 -70.385,47.4,0 -70.375,47.4,0 -70.36,47.415,0 -70.365,47.42,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -69.825,47.69,0 -69.83,47.685,0 -69.815,47.67,0 -69.8,47.685,0 -69.805,47.69,0 -69.825,47.69,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 2</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -69.995,47.71,0 -70,47.71,0 -70,47.59,0 -69.995,47.59,0 -69.97,47.615,0 -69.97,47.625,0 -69.965,47.63,0 -69.955,47.63,0 -69.94,47.645,0 -69.94,47.655,0 -69.935,47.66,0 -69.925,47.66,0 -69.9,47.685,0 -69.9,47.695,0 -69.895,47.7,0 -69.885,47.7,0 -69.86,47.725,0 -69.86,47.735,0 -69.855,47.74,0 -69.845,47.74,0 -69.83,47.755,0 -69.83,47.765,0 -69.805,47.79,0 -69.795,47.79,0 -69.79,47.795,0 -69.79,47.805,0 -69.78,47.815,0 -69.78,47.825,0 -69.765,47.84,0 -69.755,47.84,0 -69.74,47.855,0 -69.74,47.865,0 -69.715,47.89,0 -69.705,47.89,0 -69.7,47.895,0 -69.7,47.905,0 -69.69,47.915,0 -69.69,47.925,0 -69.675,47.94,0 -69.665,47.94,0 -69.65,47.955,0 -69.65,47.965,0 -69.64,47.975,0 -69.64,47.985,0 -69.635,47.99,0 -69.615,47.99,0 -69.61,47.995,0 -69.61,48,0 -69.73,48,0 -69.73,47.995,0 -69.74,47.985,0 -69.74,47.975,0 -69.745,47.97,0 -69.755,47.98,0 -69.76,47.975,0 -69.76,47.965,0 -69.78,47.945,0 -69.78,47.935,0 -69.785,47.93,0 -69.795,47.93,0 -69.82,47.905,0 -69.82,47.895,0 -69.83,47.885,0 -69.83,47.875,0 -69.835,47.87,0 -69.845,47.88,0 -69.85,47.875,0 -69.85,47.865,0 -69.87,47.845,0 -69.87,47.835,0 -69.88,47.825,0 -69.88,47.815,0 -69.895,47.8,0 -69.905,47.8,0 -69.92,47.785,0 -69.92,47.775,0 -69.935,47.76,0 -69.945,47.76,0 -69.95,47.755,0 -69.95,47.745,0 -69.965,47.73,0 -69.975,47.73,0 -69.995,47.71,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 3</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -69.56,47.965,0 -69.57,47.955,0 -69.57,47.935,0 -69.555,47.92,0 -69.535,47.92,0 -69.525,47.91,0 -69.515,47.92,0 -69.505,47.92,0 -69.5,47.925,0 -69.5,47.935,0 -69.505,47.94,0 -69.535,47.94,0 -69.54,47.945,0 -69.54,47.955,0 -69.53,47.965,0 -69.53,47.975,0 -69.51,47.995,0 -69.51,48,0 -69.555,48,0 -69.56,47.995,0 -69.56,47.965,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
               <coordinates> -129.115,48.49,0 -129.365,48.49,0 -129.37,48.485,0 -129.355,48.47,0 -129.345,48.47,0 -129.335,48.48,0 -129.275,48.48,0 -129.265,48.47,0 -129.255,48.48,0 -129.215,48.48,0 -129.205,48.47,0 -129.195,48.48,0 -129.185,48.47,0 -129.175,48.48,0 -129.115,48.48,0 -129.11,48.485,0 -129.115,48.49,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
@@ -1391314,6 +1391253,505 @@
         </Polygon>
       </Placemark>
     </Folder>
+    <Placemark>
+      <Snippet maxLines="0"> </Snippet>
+      <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Style>
+        <LineStyle>
+          <color>ff000000</color>
+        </LineStyle>
+        <PolyStyle>
+          <color>591a54d9</color>
+          <fill>1</fill>
+          <outline>1</outline>
+        </PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates> -70.005,48.23,0 -70,48.23,0 -70,48.26,0 -70.005,48.26,0 -70.01,48.255,0 -70.01,48.235,0 -70.005,48.23,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -69.985,48.26,0 -70,48.26,0 -70,48.23,0 -69.975,48.23,0 -69.965,48.22,0 -69.935,48.22,0 -69.925,48.21,0 -69.915,48.21,0 -69.89,48.185,0 -69.89,48.165,0 -69.885,48.16,0 -69.875,48.16,0 -69.855,48.14,0 -69.825,48.14,0 -69.815,48.13,0 -69.755,48.13,0 -69.745,48.12,0 -69.715,48.12,0 -69.705,48.11,0 -69.695,48.12,0 -69.685,48.12,0 -69.675,48.11,0 -69.645,48.11,0 -69.635,48.1,0 -69.625,48.11,0 -69.62,48.105,0 -69.63,48.095,0 -69.63,48.085,0 -69.655,48.06,0 -69.665,48.06,0 -69.67,48.055,0 -69.67,48.045,0 -69.685,48.03,0 -69.695,48.03,0 -69.715,48.01,0 -69.725,48.01,0 -69.73,48.005,0 -69.73,48,0 -69.61,48,0 -69.61,48.005,0 -69.605,48.01,0 -69.595,48,0 -69.585,48.01,0 -69.565,48.01,0 -69.545,48.03,0 -69.54,48.025,0 -69.55,48.015,0 -69.55,48.005,0 -69.555,48,0 -69.51,48,0 -69.51,48.005,0 -69.52,48.015,0 -69.5,48.035,0 -69.5,48.045,0 -69.495,48.05,0 -69.485,48.05,0 -69.46,48.075,0 -69.46,48.085,0 -69.45,48.095,0 -69.45,48.105,0 -69.43,48.125,0 -69.43,48.135,0 -69.41,48.155,0 -69.41,48.165,0 -69.4,48.175,0 -69.4,48.185,0 -69.38,48.205,0 -69.38,48.215,0 -69.375,48.22,0 -69.365,48.22,0 -69.345,48.24,0 -69.335,48.24,0 -69.32,48.255,0 -69.32,48.265,0 -69.315,48.27,0 -69.305,48.26,0 -69.295,48.26,0 -69.285,48.27,0 -69.275,48.27,0 -69.265,48.26,0 -69.255,48.26,0 -69.245,48.27,0 -69.235,48.26,0 -69.205,48.26,0 -69.195,48.25,0 -69.175,48.25,0 -69.165,48.24,0 -69.155,48.25,0 -69.115,48.25,0 -69.105,48.26,0 -69.095,48.26,0 -69.075,48.28,0 -69.065,48.28,0 -69.045,48.3,0 -69.035,48.3,0 -69.02,48.315,0 -69.03,48.325,0 -69.03,48.335,0 -69.02,48.345,0 -69.03,48.355,0 -69.02,48.365,0 -69.02,48.375,0 -69,48.395,0 -69,48.465,0 -69.005,48.46,0 -69.025,48.46,0 -69.03,48.465,0 -69.03,48.475,0 -69.025,48.48,0 -69.005,48.48,0 -69,48.485,0 -69,48.605,0 -69.015,48.59,0 -69.025,48.59,0 -69.045,48.57,0 -69.055,48.57,0 -69.065,48.56,0 -69.075,48.56,0 -69.085,48.55,0 -69.095,48.55,0 -69.11,48.535,0 -69.11,48.525,0 -69.115,48.52,0 -69.125,48.52,0 -69.145,48.5,0 -69.155,48.5,0 -69.165,48.49,0 -69.175,48.49,0 -69.195,48.47,0 -69.205,48.47,0 -69.225,48.45,0 -69.235,48.45,0 -69.24,48.445,0 -69.24,48.435,0 -69.245,48.43,0 -69.255,48.43,0 -69.265,48.42,0 -69.275,48.42,0 -69.295,48.4,0 -69.305,48.4,0 -69.32,48.385,0 -69.32,48.375,0 -69.325,48.37,0 -69.335,48.38,0 -69.34,48.375,0 -69.34,48.365,0 -69.345,48.36,0 -69.365,48.36,0 -69.375,48.35,0 -69.385,48.35,0 -69.39,48.345,0 -69.39,48.335,0 -69.395,48.33,0 -69.405,48.33,0 -69.435,48.3,0 -69.445,48.3,0 -69.45,48.295,0 -69.45,48.285,0 -69.46,48.275,0 -69.46,48.265,0 -69.465,48.26,0 -69.485,48.26,0 -69.49,48.255,0 -69.49,48.245,0 -69.495,48.24,0 -69.505,48.24,0 -69.525,48.22,0 -69.535,48.22,0 -69.55,48.205,0 -69.55,48.195,0 -69.555,48.19,0 -69.565,48.2,0 -69.57,48.195,0 -69.57,48.185,0 -69.585,48.17,0 -69.595,48.17,0 -69.605,48.16,0 -69.615,48.16,0 -69.63,48.145,0 -69.63,48.135,0 -69.635,48.13,0 -69.685,48.13,0 -69.695,48.14,0 -69.725,48.14,0 -69.735,48.15,0 -69.745,48.14,0 -69.755,48.14,0 -69.765,48.15,0 -69.795,48.15,0 -69.805,48.16,0 -69.825,48.16,0 -69.83,48.165,0 -69.83,48.175,0 -69.835,48.18,0 -69.845,48.18,0 -69.85,48.185,0 -69.85,48.195,0 -69.87,48.215,0 -69.87,48.225,0 -69.875,48.23,0 -69.905,48.23,0 -69.915,48.24,0 -69.945,48.24,0 -69.955,48.25,0 -69.975,48.25,0 -69.985,48.26,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -69.045,48.47,0 -69.05,48.465,0 -69.045,48.46,0 -69.04,48.465,0 -69.045,48.47,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -69.355,48.27,0 -69.37,48.255,0 -69.37,48.245,0 -69.365,48.24,0 -69.35,48.255,0 -69.35,48.265,0 -69.355,48.27,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -69.57,48.065,0 -69.58,48.055,0 -69.58,48.045,0 -69.575,48.04,0 -69.565,48.05,0 -69.545,48.05,0 -69.525,48.07,0 -69.515,48.07,0 -69.5,48.085,0 -69.5,48.115,0 -69.49,48.125,0 -69.49,48.135,0 -69.47,48.155,0 -69.475,48.16,0 -69.485,48.16,0 -69.49,48.155,0 -69.49,48.145,0 -69.505,48.13,0 -69.515,48.13,0 -69.53,48.115,0 -69.53,48.105,0 -69.535,48.1,0 -69.545,48.11,0 -69.55,48.105,0 -69.55,48.095,0 -69.57,48.075,0 -69.57,48.065,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.075,49,0 -68.095,49,0 -68.085,48.99,0 -68.075,49,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 2</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.005,48.75,0 -68.015,48.75,0 -68.025,48.76,0 -68.035,48.76,0 -68.04,48.755,0 -68.04,48.745,0 -68.035,48.74,0 -68.005,48.74,0 -68,48.745,0 -68.005,48.75,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 3</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.105,48.73,0 -68.135,48.73,0 -68.14,48.725,0 -68.135,48.72,0 -68.115,48.72,0 -68.105,48.71,0 -68.1,48.715,0 -68.1,48.725,0 -68.105,48.73,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 4</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.175,48.93,0 -68.18,48.925,0 -68.175,48.92,0 -68.17,48.925,0 -68.175,48.93,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 5</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.235,48.69,0 -68.265,48.69,0 -68.27,48.685,0 -68.27,48.675,0 -68.265,48.67,0 -68.255,48.67,0 -68.245,48.68,0 -68.235,48.68,0 -68.23,48.685,0 -68.235,48.69,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 6</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.565,48.54,0 -68.57,48.535,0 -68.565,48.53,0 -68.56,48.535,0 -68.565,48.54,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 7</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.555,48.52,0 -68.56,48.515,0 -68.555,48.51,0 -68.545,48.51,0 -68.53,48.495,0 -68.54,48.485,0 -68.525,48.47,0 -68.515,48.47,0 -68.51,48.475,0 -68.51,48.485,0 -68.5,48.495,0 -68.51,48.505,0 -68.49,48.525,0 -68.495,48.53,0 -68.505,48.53,0 -68.515,48.54,0 -68.535,48.52,0 -68.555,48.52,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 8</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.995,48.61,0 -69,48.605,0 -69,48.485,0 -68.995,48.49,0 -68.985,48.49,0 -68.975,48.5,0 -68.965,48.5,0 -68.955,48.51,0 -68.935,48.51,0 -68.915,48.53,0 -68.885,48.53,0 -68.875,48.54,0 -68.865,48.54,0 -68.86,48.545,0 -68.86,48.555,0 -68.855,48.56,0 -68.825,48.56,0 -68.815,48.57,0 -68.805,48.57,0 -68.795,48.58,0 -68.785,48.58,0 -68.775,48.59,0 -68.765,48.59,0 -68.755,48.6,0 -68.745,48.6,0 -68.735,48.61,0 -68.725,48.61,0 -68.715,48.62,0 -68.705,48.61,0 -68.685,48.63,0 -68.665,48.63,0 -68.655,48.64,0 -68.645,48.64,0 -68.635,48.65,0 -68.625,48.65,0 -68.615,48.66,0 -68.595,48.66,0 -68.585,48.67,0 -68.575,48.67,0 -68.565,48.68,0 -68.545,48.68,0 -68.525,48.7,0 -68.505,48.7,0 -68.485,48.72,0 -68.475,48.71,0 -68.465,48.72,0 -68.455,48.72,0 -68.445,48.73,0 -68.435,48.73,0 -68.425,48.74,0 -68.415,48.74,0 -68.405,48.75,0 -68.395,48.75,0 -68.385,48.76,0 -68.375,48.75,0 -68.37,48.755,0 -68.37,48.765,0 -68.365,48.77,0 -68.355,48.77,0 -68.345,48.78,0 -68.335,48.77,0 -68.315,48.79,0 -68.295,48.79,0 -68.285,48.8,0 -68.275,48.8,0 -68.265,48.81,0 -68.255,48.81,0 -68.245,48.82,0 -68.225,48.82,0 -68.215,48.83,0 -68.205,48.83,0 -68.195,48.84,0 -68.175,48.84,0 -68.155,48.86,0 -68.145,48.85,0 -68.135,48.86,0 -68.125,48.86,0 -68.12,48.865,0 -68.12,48.875,0 -68.115,48.88,0 -68.105,48.87,0 -68.095,48.88,0 -68.085,48.88,0 -68.075,48.89,0 -68.065,48.89,0 -68.055,48.9,0 -68.045,48.89,0 -68.04,48.895,0 -68.04,48.905,0 -68.035,48.91,0 -68.025,48.91,0 -68.015,48.92,0 -68,48.92,0 -68,48.98,0 -68.015,48.98,0 -68.025,48.97,0 -68.035,48.97,0 -68.045,48.96,0 -68.065,48.96,0 -68.075,48.95,0 -68.095,48.95,0 -68.115,48.93,0 -68.135,48.93,0 -68.155,48.91,0 -68.165,48.92,0 -68.17,48.915,0 -68.17,48.905,0 -68.175,48.9,0 -68.205,48.9,0 -68.215,48.89,0 -68.225,48.89,0 -68.235,48.88,0 -68.245,48.88,0 -68.255,48.87,0 -68.265,48.87,0 -68.275,48.86,0 -68.295,48.86,0 -68.305,48.85,0 -68.325,48.85,0 -68.345,48.83,0 -68.365,48.83,0 -68.385,48.81,0 -68.395,48.82,0 -68.405,48.81,0 -68.415,48.81,0 -68.425,48.8,0 -68.435,48.8,0 -68.445,48.79,0 -68.455,48.79,0 -68.465,48.78,0 -68.475,48.78,0 -68.485,48.77,0 -68.49,48.775,0 -68.49,48.795,0 -68.485,48.8,0 -68.475,48.8,0 -68.465,48.81,0 -68.455,48.81,0 -68.445,48.82,0 -68.435,48.82,0 -68.43,48.825,0 -68.43,48.835,0 -68.425,48.84,0 -68.415,48.83,0 -68.405,48.84,0 -68.385,48.84,0 -68.375,48.83,0 -68.365,48.84,0 -68.345,48.84,0 -68.34,48.845,0 -68.345,48.85,0 -68.355,48.85,0 -68.36,48.855,0 -68.36,48.865,0 -68.355,48.87,0 -68.325,48.87,0 -68.315,48.88,0 -68.305,48.88,0 -68.3,48.885,0 -68.3,48.895,0 -68.295,48.9,0 -68.265,48.9,0 -68.255,48.91,0 -68.245,48.91,0 -68.225,48.93,0 -68.205,48.93,0 -68.195,48.94,0 -68.175,48.94,0 -68.17,48.945,0 -68.17,48.955,0 -68.165,48.96,0 -68.155,48.96,0 -68.145,48.97,0 -68.125,48.97,0 -68.115,48.98,0 -68.105,48.98,0 -68.1,48.985,0 -68.1,48.995,0 -68.095,49,0 -68.225,49,0 -68.245,48.98,0 -68.255,48.98,0 -68.265,48.97,0 -68.275,48.97,0 -68.295,48.95,0 -68.305,48.95,0 -68.315,48.94,0 -68.345,48.94,0 -68.35,48.935,0 -68.35,48.925,0 -68.355,48.92,0 -68.365,48.93,0 -68.37,48.925,0 -68.37,48.915,0 -68.375,48.91,0 -68.395,48.91,0 -68.405,48.9,0 -68.415,48.9,0 -68.42,48.895,0 -68.42,48.885,0 -68.425,48.88,0 -68.435,48.89,0 -68.455,48.87,0 -68.465,48.87,0 -68.475,48.86,0 -68.485,48.86,0 -68.495,48.85,0 -68.505,48.85,0 -68.515,48.84,0 -68.525,48.84,0 -68.535,48.83,0 -68.545,48.83,0 -68.555,48.82,0 -68.565,48.83,0 -68.57,48.825,0 -68.57,48.815,0 -68.575,48.81,0 -68.585,48.81,0 -68.595,48.8,0 -68.615,48.8,0 -68.625,48.79,0 -68.635,48.79,0 -68.645,48.78,0 -68.665,48.78,0 -68.685,48.76,0 -68.715,48.76,0 -68.72,48.755,0 -68.72,48.745,0 -68.725,48.74,0 -68.735,48.75,0 -68.74,48.745,0 -68.74,48.735,0 -68.745,48.73,0 -68.775,48.73,0 -68.795,48.71,0 -68.805,48.71,0 -68.815,48.7,0 -68.825,48.7,0 -68.835,48.69,0 -68.845,48.69,0 -68.855,48.68,0 -68.875,48.68,0 -68.895,48.66,0 -68.905,48.66,0 -68.925,48.64,0 -68.935,48.64,0 -68.955,48.62,0 -68.975,48.62,0 -68.985,48.61,0 -68.995,48.61,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.655,48.71,0 -68.66,48.705,0 -68.655,48.7,0 -68.65,48.705,0 -68.655,48.71,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.635,48.72,0 -68.64,48.715,0 -68.635,48.71,0 -68.625,48.71,0 -68.62,48.715,0 -68.625,48.72,0 -68.635,48.72,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.585,48.74,0 -68.59,48.735,0 -68.585,48.73,0 -68.58,48.735,0 -68.585,48.74,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.565,48.75,0 -68.57,48.745,0 -68.565,48.74,0 -68.545,48.74,0 -68.54,48.745,0 -68.545,48.75,0 -68.565,48.75,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.525,48.77,0 -68.53,48.765,0 -68.525,48.76,0 -68.505,48.76,0 -68.5,48.765,0 -68.5,48.775,0 -68.505,48.78,0 -68.515,48.77,0 -68.525,48.77,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 9</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -69,48.475,0 -69,48.405,0 -68.995,48.41,0 -68.985,48.41,0 -68.975,48.42,0 -68.965,48.41,0 -68.955,48.42,0 -68.935,48.42,0 -68.915,48.44,0 -68.905,48.43,0 -68.895,48.44,0 -68.885,48.44,0 -68.875,48.45,0 -68.855,48.45,0 -68.845,48.46,0 -68.835,48.45,0 -68.83,48.455,0 -68.83,48.465,0 -68.825,48.47,0 -68.795,48.47,0 -68.785,48.48,0 -68.765,48.48,0 -68.755,48.49,0 -68.725,48.49,0 -68.715,48.5,0 -68.685,48.5,0 -68.68,48.505,0 -68.7,48.525,0 -68.695,48.53,0 -68.685,48.52,0 -68.675,48.52,0 -68.665,48.51,0 -68.655,48.52,0 -68.645,48.52,0 -68.635,48.51,0 -68.625,48.52,0 -68.615,48.52,0 -68.605,48.53,0 -68.585,48.53,0 -68.58,48.535,0 -68.58,48.545,0 -68.59,48.555,0 -68.585,48.56,0 -68.575,48.56,0 -68.565,48.57,0 -68.555,48.57,0 -68.545,48.58,0 -68.515,48.58,0 -68.51,48.575,0 -68.51,48.565,0 -68.495,48.55,0 -68.48,48.565,0 -68.48,48.595,0 -68.475,48.6,0 -68.465,48.59,0 -68.46,48.595,0 -68.46,48.605,0 -68.455,48.61,0 -68.435,48.61,0 -68.43,48.605,0 -68.44,48.595,0 -68.44,48.585,0 -68.435,48.58,0 -68.415,48.58,0 -68.405,48.59,0 -68.395,48.59,0 -68.385,48.6,0 -68.375,48.6,0 -68.37,48.605,0 -68.385,48.62,0 -68.395,48.61,0 -68.415,48.61,0 -68.42,48.615,0 -68.405,48.63,0 -68.385,48.63,0 -68.375,48.64,0 -68.365,48.63,0 -68.355,48.63,0 -68.345,48.64,0 -68.335,48.63,0 -68.33,48.635,0 -68.33,48.645,0 -68.325,48.65,0 -68.315,48.65,0 -68.29,48.675,0 -68.295,48.68,0 -68.315,48.68,0 -68.325,48.67,0 -68.345,48.67,0 -68.355,48.66,0 -68.365,48.66,0 -68.375,48.65,0 -68.395,48.65,0 -68.405,48.64,0 -68.415,48.64,0 -68.425,48.63,0 -68.445,48.63,0 -68.45,48.635,0 -68.45,48.645,0 -68.445,48.65,0 -68.435,48.64,0 -68.42,48.655,0 -68.42,48.665,0 -68.415,48.67,0 -68.405,48.66,0 -68.4,48.665,0 -68.4,48.675,0 -68.395,48.68,0 -68.385,48.68,0 -68.375,48.69,0 -68.365,48.68,0 -68.345,48.7,0 -68.325,48.7,0 -68.315,48.71,0 -68.305,48.71,0 -68.295,48.72,0 -68.285,48.72,0 -68.275,48.73,0 -68.265,48.73,0 -68.26,48.725,0 -68.275,48.71,0 -68.285,48.71,0 -68.29,48.705,0 -68.285,48.7,0 -68.245,48.7,0 -68.235,48.71,0 -68.225,48.71,0 -68.22,48.715,0 -68.22,48.735,0 -68.23,48.745,0 -68.225,48.75,0 -68.205,48.75,0 -68.185,48.77,0 -68.175,48.76,0 -68.165,48.77,0 -68.155,48.77,0 -68.15,48.775,0 -68.15,48.785,0 -68.145,48.79,0 -68.135,48.78,0 -68.125,48.79,0 -68.115,48.79,0 -68.105,48.8,0 -68.095,48.8,0 -68.085,48.81,0 -68.075,48.8,0 -68.07,48.805,0 -68.07,48.815,0 -68.065,48.82,0 -68.035,48.82,0 -68.015,48.84,0 -68,48.84,0 -68,48.9,0 -68.015,48.9,0 -68.025,48.89,0 -68.035,48.89,0 -68.045,48.88,0 -68.055,48.88,0 -68.065,48.87,0 -68.075,48.87,0 -68.085,48.86,0 -68.095,48.87,0 -68.1,48.865,0 -68.1,48.855,0 -68.105,48.85,0 -68.135,48.85,0 -68.155,48.83,0 -68.165,48.83,0 -68.175,48.82,0 -68.195,48.82,0 -68.205,48.81,0 -68.215,48.81,0 -68.225,48.8,0 -68.255,48.8,0 -68.275,48.78,0 -68.285,48.78,0 -68.295,48.77,0 -68.305,48.77,0 -68.315,48.76,0 -68.325,48.77,0 -68.33,48.765,0 -68.33,48.755,0 -68.335,48.75,0 -68.365,48.75,0 -68.375,48.74,0 -68.385,48.74,0 -68.395,48.73,0 -68.405,48.73,0 -68.415,48.72,0 -68.425,48.72,0 -68.435,48.71,0 -68.445,48.71,0 -68.455,48.7,0 -68.465,48.7,0 -68.475,48.69,0 -68.495,48.69,0 -68.505,48.68,0 -68.525,48.68,0 -68.545,48.66,0 -68.565,48.66,0 -68.585,48.64,0 -68.625,48.64,0 -68.645,48.62,0 -68.655,48.62,0 -68.665,48.61,0 -68.675,48.61,0 -68.685,48.6,0 -68.715,48.6,0 -68.725,48.59,0 -68.735,48.59,0 -68.745,48.58,0 -68.755,48.58,0 -68.765,48.57,0 -68.775,48.57,0 -68.785,48.56,0 -68.795,48.56,0 -68.805,48.55,0 -68.835,48.55,0 -68.84,48.545,0 -68.84,48.535,0 -68.845,48.53,0 -68.855,48.54,0 -68.865,48.53,0 -68.875,48.53,0 -68.88,48.525,0 -68.88,48.515,0 -68.885,48.51,0 -68.895,48.52,0 -68.905,48.51,0 -68.915,48.51,0 -68.925,48.5,0 -68.935,48.5,0 -68.945,48.49,0 -68.955,48.5,0 -68.96,48.495,0 -68.96,48.485,0 -68.965,48.48,0 -68.975,48.48,0 -68.985,48.47,0 -68.995,48.48,0 -69,48.475,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.245,48.74,0 -68.25,48.735,0 -68.245,48.73,0 -68.24,48.735,0 -68.245,48.74,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.745,48.51,0 -68.75,48.505,0 -68.745,48.5,0 -68.74,48.505,0 -68.745,48.51,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.715,48.52,0 -68.72,48.515,0 -68.715,48.51,0 -68.71,48.515,0 -68.715,48.52,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.675,48.54,0 -68.68,48.535,0 -68.675,48.53,0 -68.67,48.535,0 -68.675,48.54,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.615,48.58,0 -68.62,48.575,0 -68.615,48.57,0 -68.61,48.575,0 -68.615,48.58,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.575,48.6,0 -68.58,48.595,0 -68.58,48.585,0 -68.575,48.58,0 -68.57,48.585,0 -68.57,48.595,0 -68.575,48.6,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.545,48.61,0 -68.55,48.605,0 -68.545,48.6,0 -68.535,48.6,0 -68.53,48.605,0 -68.535,48.61,0 -68.545,48.61,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.475,48.64,0 -68.48,48.635,0 -68.475,48.63,0 -68.47,48.635,0 -68.475,48.64,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.515,48.62,0 -68.52,48.615,0 -68.515,48.61,0 -68.505,48.61,0 -68.49,48.625,0 -68.495,48.63,0 -68.505,48.62,0 -68.515,48.62,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.805,49,0 -67.825,49,0 -67.815,48.99,0 -67.805,49,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 2</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.875,48.81,0 -67.89,48.795,0 -67.875,48.78,0 -67.865,48.78,0 -67.855,48.79,0 -67.835,48.79,0 -67.825,48.8,0 -67.795,48.8,0 -67.79,48.805,0 -67.79,48.815,0 -67.795,48.82,0 -67.855,48.82,0 -67.865,48.81,0 -67.875,48.81,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 3</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.995,48.98,0 -68,48.98,0 -68,48.92,0 -67.995,48.92,0 -67.985,48.93,0 -67.975,48.93,0 -67.965,48.94,0 -67.945,48.94,0 -67.925,48.96,0 -67.915,48.95,0 -67.905,48.96,0 -67.895,48.96,0 -67.89,48.965,0 -67.89,48.975,0 -67.885,48.98,0 -67.875,48.97,0 -67.865,48.98,0 -67.855,48.98,0 -67.845,48.99,0 -67.835,48.99,0 -67.825,49,0 -67.975,49,0 -67.995,48.98,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 4</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.615,49,0 -67.805,49,0 -67.8,48.995,0 -67.815,48.98,0 -67.825,48.98,0 -67.835,48.97,0 -67.845,48.97,0 -67.855,48.96,0 -67.865,48.96,0 -67.875,48.95,0 -67.885,48.95,0 -67.895,48.94,0 -67.905,48.94,0 -67.915,48.93,0 -67.935,48.93,0 -67.945,48.92,0 -67.965,48.92,0 -67.985,48.9,0 -68,48.9,0 -68,48.84,0 -67.995,48.84,0 -67.985,48.85,0 -67.975,48.85,0 -67.965,48.86,0 -67.945,48.86,0 -67.935,48.87,0 -67.925,48.87,0 -67.915,48.88,0 -67.905,48.88,0 -67.895,48.89,0 -67.875,48.89,0 -67.855,48.91,0 -67.845,48.9,0 -67.835,48.91,0 -67.825,48.91,0 -67.815,48.92,0 -67.805,48.92,0 -67.795,48.93,0 -67.785,48.93,0 -67.775,48.94,0 -67.765,48.94,0 -67.755,48.95,0 -67.745,48.94,0 -67.74,48.945,0 -67.74,48.955,0 -67.735,48.96,0 -67.705,48.96,0 -67.695,48.97,0 -67.685,48.97,0 -67.675,48.98,0 -67.665,48.98,0 -67.655,48.99,0 -67.645,48.98,0 -67.635,48.99,0 -67.625,48.99,0 -67.615,49,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.785,49,0 -67.79,48.995,0 -67.785,48.99,0 -67.78,48.995,0 -67.785,49,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 5</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.145,48.99,0 -67.135,49,0 -67.275,49,0 -67.285,48.99,0 -67.305,48.99,0 -67.325,48.97,0 -67.335,48.98,0 -67.345,48.98,0 -67.355,48.97,0 -67.365,48.98,0 -67.37,48.975,0 -67.37,48.965,0 -67.375,48.96,0 -67.405,48.96,0 -67.415,48.95,0 -67.445,48.95,0 -67.45,48.945,0 -67.45,48.935,0 -67.455,48.93,0 -67.465,48.94,0 -67.475,48.93,0 -67.485,48.93,0 -67.495,48.94,0 -67.505,48.94,0 -67.51,48.935,0 -67.51,48.925,0 -67.515,48.92,0 -67.535,48.92,0 -67.545,48.91,0 -67.555,48.91,0 -67.565,48.9,0 -67.575,48.9,0 -67.585,48.89,0 -67.595,48.9,0 -67.605,48.89,0 -67.635,48.89,0 -67.645,48.88,0 -67.665,48.88,0 -67.685,48.86,0 -67.695,48.86,0 -67.705,48.85,0 -67.735,48.85,0 -67.745,48.84,0 -67.755,48.85,0 -67.765,48.85,0 -67.775,48.84,0 -67.785,48.84,0 -67.79,48.835,0 -67.78,48.825,0 -67.78,48.815,0 -67.775,48.81,0 -67.765,48.82,0 -67.755,48.82,0 -67.745,48.83,0 -67.735,48.82,0 -67.725,48.83,0 -67.705,48.83,0 -67.695,48.84,0 -67.665,48.84,0 -67.655,48.85,0 -67.645,48.85,0 -67.635,48.86,0 -67.625,48.86,0 -67.615,48.87,0 -67.605,48.86,0 -67.595,48.87,0 -67.58,48.855,0 -67.59,48.845,0 -67.575,48.83,0 -67.565,48.83,0 -67.56,48.835,0 -67.56,48.845,0 -67.54,48.865,0 -67.54,48.875,0 -67.525,48.89,0 -67.495,48.89,0 -67.49,48.895,0 -67.49,48.905,0 -67.485,48.91,0 -67.475,48.9,0 -67.465,48.91,0 -67.435,48.91,0 -67.425,48.92,0 -67.405,48.92,0 -67.395,48.93,0 -67.365,48.93,0 -67.355,48.94,0 -67.315,48.94,0 -67.295,48.96,0 -67.275,48.96,0 -67.265,48.97,0 -67.235,48.97,0 -67.225,48.98,0 -67.215,48.97,0 -67.205,48.98,0 -67.185,48.98,0 -67.175,48.99,0 -67.145,48.99,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
     <Folder>
       <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
       <Placemark>
@@ -1395402,6 +1395840,480 @@
               <coordinates> -122.955,49.16,0 -123,49.16,0 -123,49.15,0 -122.945,49.15,0 -122.935,49.16,0 -122.925,49.16,0 -122.91,49.175,0 -122.91,49.195,0 -122.915,49.2,0 -122.93,49.185,0 -122.93,49.175,0 -122.935,49.17,0 -122.945,49.17,0 -122.955,49.16,0</coordinates>
             </LinearRing>
           </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.02,49.115,0 -68,49.135,0 -68,49.25,0 -68.075,49.25,0 -68.085,49.26,0 -68.105,49.26,0 -68.115,49.27,0 -68.135,49.27,0 -68.15,49.255,0 -68.14,49.245,0 -68.15,49.235,0 -68.145,49.23,0 -68.135,49.23,0 -68.125,49.22,0 -68.115,49.23,0 -68.105,49.23,0 -68.085,49.21,0 -68.065,49.21,0 -68.06,49.205,0 -68.06,49.185,0 -68.05,49.175,0 -68.07,49.155,0 -68.07,49.145,0 -68.09,49.125,0 -68.08,49.115,0 -68.08,49.105,0 -68.1,49.085,0 -68.1,49.075,0 -68.12,49.055,0 -68.12,49.045,0 -68.125,49.04,0 -68.135,49.05,0 -68.155,49.03,0 -68.165,49.03,0 -68.175,49.02,0 -68.185,49.02,0 -68.195,49.01,0 -68.205,49.01,0 -68.215,49,0 -68.065,49,0 -68.06,49.005,0 -68.06,49.025,0 -68.07,49.035,0 -68.065,49.04,0 -68.055,49.03,0 -68.05,49.035,0 -68.05,49.045,0 -68.04,49.055,0 -68.05,49.065,0 -68.04,49.075,0 -68.04,49.085,0 -68.02,49.105,0 -68.02,49.115,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 2</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -68.005,49.03,0 -68,49.035,0 -68,49.06,0 -68.005,49.06,0 -68.025,49.04,0 -68.035,49.04,0 -68.05,49.025,0 -68.05,49.015,0 -68.045,49.01,0 -68.035,49.02,0 -68.025,49.02,0 -68.015,49.03,0 -68.005,49.03,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.985,49.25,0 -68,49.25,0 -68,49.155,0 -67.995,49.16,0 -67.99,49.155,0 -67.99,49.145,0 -67.985,49.14,0 -67.975,49.14,0 -67.96,49.125,0 -67.96,49.115,0 -67.93,49.085,0 -67.93,49.075,0 -67.915,49.06,0 -67.895,49.06,0 -67.89,49.055,0 -67.89,49.045,0 -67.88,49.035,0 -67.885,49.03,0 -67.895,49.03,0 -67.905,49.02,0 -67.915,49.02,0 -67.925,49.01,0 -67.935,49.02,0 -67.94,49.015,0 -67.94,49.005,0 -67.945,49,0 -67.605,49,0 -67.595,49.01,0 -67.565,49.01,0 -67.555,49.02,0 -67.515,49.02,0 -67.505,49.03,0 -67.495,49.03,0 -67.485,49.04,0 -67.475,49.03,0 -67.465,49.04,0 -67.445,49.04,0 -67.435,49.05,0 -67.405,49.05,0 -67.395,49.06,0 -67.385,49.05,0 -67.375,49.06,0 -67.365,49.06,0 -67.355,49.07,0 -67.315,49.07,0 -67.305,49.08,0 -67.275,49.08,0 -67.265,49.09,0 -67.245,49.09,0 -67.235,49.1,0 -67.205,49.1,0 -67.195,49.11,0 -67.185,49.1,0 -67.175,49.11,0 -67.155,49.11,0 -67.145,49.12,0 -67.115,49.12,0 -67.105,49.13,0 -67.075,49.13,0 -67.065,49.14,0 -67.045,49.14,0 -67.035,49.15,0 -67.025,49.14,0 -67.015,49.15,0 -67.005,49.15,0 -67,49.145,0 -67,49.215,0 -67.005,49.21,0 -67.015,49.22,0 -67.025,49.22,0 -67.035,49.21,0 -67.045,49.22,0 -67.055,49.21,0 -67.075,49.21,0 -67.08,49.215,0 -67.065,49.23,0 -67.055,49.22,0 -67.045,49.23,0 -67.035,49.23,0 -67.025,49.24,0 -67.015,49.24,0 -67.005,49.25,0 -67,49.25,0 -67,49.31,0 -67.025,49.31,0 -67.035,49.3,0 -67.045,49.31,0 -67.055,49.3,0 -67.065,49.3,0 -67.075,49.29,0 -67.08,49.295,0 -67.065,49.31,0 -67.055,49.31,0 -67.05,49.315,0 -67.05,49.325,0 -67.045,49.33,0 -67.015,49.33,0 -67.005,49.34,0 -67,49.335,0 -67,49.415,0 -67.005,49.41,0 -67.015,49.41,0 -67.04,49.385,0 -67.04,49.375,0 -67.045,49.37,0 -67.055,49.38,0 -67.06,49.375,0 -67.06,49.365,0 -67.065,49.36,0 -67.085,49.36,0 -67.095,49.35,0 -67.105,49.35,0 -67.115,49.34,0 -67.12,49.345,0 -67.11,49.355,0 -67.11,49.365,0 -67.09,49.385,0 -67.09,49.395,0 -67.075,49.41,0 -67.065,49.41,0 -67.04,49.435,0 -67.04,49.445,0 -67.035,49.45,0 -67.015,49.45,0 -67.01,49.455,0 -67.01,49.465,0 -67,49.475,0 -67,49.605,0 -67.005,49.6,0 -67.02,49.615,0 -67.02,49.625,0 -67,49.645,0 -67,49.715,0 -67.01,49.705,0 -67.01,49.695,0 -67.04,49.665,0 -67.04,49.655,0 -67.06,49.635,0 -67.06,49.625,0 -67.08,49.605,0 -67.08,49.595,0 -67.11,49.565,0 -67.11,49.555,0 -67.1,49.545,0 -67.125,49.52,0 -67.135,49.52,0 -67.14,49.515,0 -67.14,49.495,0 -67.145,49.49,0 -67.155,49.49,0 -67.18,49.465,0 -67.18,49.455,0 -67.2,49.435,0 -67.2,49.425,0 -67.205,49.42,0 -67.215,49.43,0 -67.23,49.415,0 -67.23,49.405,0 -67.235,49.4,0 -67.255,49.4,0 -67.26,49.395,0 -67.26,49.385,0 -67.28,49.365,0 -67.27,49.355,0 -67.27,49.345,0 -67.275,49.34,0 -67.285,49.35,0 -67.305,49.35,0 -67.31,49.345,0 -67.3,49.335,0 -67.3,49.325,0 -67.305,49.32,0 -67.315,49.33,0 -67.325,49.32,0 -67.335,49.32,0 -67.345,49.31,0 -67.355,49.31,0 -67.365,49.3,0 -67.385,49.3,0 -67.395,49.29,0 -67.415,49.29,0 -67.425,49.28,0 -67.515,49.28,0 -67.525,49.27,0 -67.535,49.27,0 -67.545,49.28,0 -67.555,49.27,0 -67.625,49.27,0 -67.635,49.26,0 -67.645,49.27,0 -67.655,49.26,0 -67.665,49.26,0 -67.675,49.27,0 -67.685,49.26,0 -67.725,49.26,0 -67.735,49.25,0 -67.745,49.26,0 -67.755,49.26,0 -67.765,49.25,0 -67.775,49.26,0 -67.785,49.26,0 -67.795,49.25,0 -67.805,49.25,0 -67.815,49.26,0 -67.825,49.25,0 -67.835,49.25,0 -67.845,49.26,0 -67.855,49.25,0 -67.865,49.25,0 -67.875,49.26,0 -67.885,49.25,0 -67.965,49.25,0 -67.975,49.26,0 -67.985,49.25,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.985,49.21,0 -67.99,49.205,0 -67.985,49.2,0 -67.975,49.2,0 -67.97,49.195,0 -67.97,49.185,0 -67.965,49.18,0 -67.955,49.18,0 -67.935,49.16,0 -67.915,49.16,0 -67.9,49.145,0 -67.9,49.135,0 -67.895,49.13,0 -67.875,49.13,0 -67.865,49.12,0 -67.845,49.12,0 -67.825,49.1,0 -67.81,49.115,0 -67.82,49.125,0 -67.82,49.135,0 -67.815,49.14,0 -67.805,49.14,0 -67.8,49.135,0 -67.8,49.115,0 -67.795,49.11,0 -67.785,49.11,0 -67.78,49.105,0 -67.785,49.1,0 -67.795,49.1,0 -67.8,49.095,0 -67.8,49.075,0 -67.795,49.07,0 -67.785,49.08,0 -67.775,49.08,0 -67.765,49.09,0 -67.755,49.08,0 -67.75,49.085,0 -67.75,49.095,0 -67.745,49.1,0 -67.715,49.1,0 -67.705,49.11,0 -67.695,49.11,0 -67.685,49.12,0 -67.675,49.12,0 -67.665,49.13,0 -67.655,49.13,0 -67.645,49.14,0 -67.625,49.14,0 -67.615,49.15,0 -67.595,49.15,0 -67.575,49.17,0 -67.565,49.16,0 -67.555,49.17,0 -67.545,49.17,0 -67.54,49.175,0 -67.54,49.185,0 -67.545,49.19,0 -67.575,49.19,0 -67.595,49.17,0 -67.615,49.17,0 -67.635,49.15,0 -67.645,49.15,0 -67.655,49.14,0 -67.665,49.15,0 -67.675,49.14,0 -67.685,49.14,0 -67.695,49.15,0 -67.7,49.145,0 -67.69,49.135,0 -67.695,49.13,0 -67.705,49.13,0 -67.715,49.12,0 -67.725,49.13,0 -67.735,49.12,0 -67.745,49.12,0 -67.75,49.115,0 -67.75,49.105,0 -67.755,49.1,0 -67.765,49.11,0 -67.775,49.11,0 -67.78,49.115,0 -67.765,49.13,0 -67.755,49.13,0 -67.74,49.145,0 -67.75,49.155,0 -67.735,49.17,0 -67.705,49.17,0 -67.695,49.16,0 -67.685,49.16,0 -67.68,49.165,0 -67.69,49.175,0 -67.69,49.185,0 -67.685,49.19,0 -67.635,49.19,0 -67.63,49.195,0 -67.63,49.215,0 -67.635,49.22,0 -67.645,49.22,0 -67.655,49.21,0 -67.665,49.22,0 -67.675,49.22,0 -67.685,49.21,0 -67.695,49.22,0 -67.705,49.22,0 -67.715,49.21,0 -67.755,49.21,0 -67.765,49.22,0 -67.775,49.21,0 -67.785,49.21,0 -67.795,49.22,0 -67.805,49.21,0 -67.935,49.21,0 -67.945,49.2,0 -67.955,49.2,0 -67.965,49.21,0 -67.985,49.21,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.075,49.49,0 -67.11,49.455,0 -67.11,49.445,0 -67.105,49.44,0 -67.09,49.455,0 -67.09,49.465,0 -67.07,49.485,0 -67.075,49.49,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.105,49.21,0 -67.11,49.205,0 -67.105,49.2,0 -67.1,49.205,0 -67.105,49.21,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.135,49.43,0 -67.14,49.425,0 -67.135,49.42,0 -67.13,49.425,0 -67.135,49.43,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.135,49.35,0 -67.14,49.345,0 -67.14,49.335,0 -67.135,49.33,0 -67.13,49.335,0 -67.13,49.345,0 -67.135,49.35,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.725,49.04,0 -67.73,49.035,0 -67.73,49.025,0 -67.725,49.02,0 -67.715,49.03,0 -67.685,49.03,0 -67.675,49.04,0 -67.665,49.04,0 -67.655,49.05,0 -67.645,49.05,0 -67.635,49.06,0 -67.625,49.05,0 -67.62,49.055,0 -67.62,49.065,0 -67.615,49.07,0 -67.585,49.07,0 -67.565,49.09,0 -67.545,49.09,0 -67.535,49.1,0 -67.525,49.1,0 -67.515,49.11,0 -67.495,49.11,0 -67.485,49.12,0 -67.475,49.12,0 -67.465,49.13,0 -67.455,49.13,0 -67.445,49.14,0 -67.435,49.14,0 -67.425,49.15,0 -67.415,49.15,0 -67.405,49.16,0 -67.385,49.16,0 -67.375,49.17,0 -67.365,49.17,0 -67.36,49.175,0 -67.36,49.185,0 -67.365,49.19,0 -67.375,49.18,0 -67.385,49.18,0 -67.395,49.17,0 -67.405,49.17,0 -67.415,49.16,0 -67.425,49.17,0 -67.43,49.165,0 -67.43,49.155,0 -67.435,49.15,0 -67.465,49.15,0 -67.485,49.13,0 -67.525,49.13,0 -67.545,49.11,0 -67.565,49.11,0 -67.585,49.09,0 -67.595,49.1,0 -67.605,49.09,0 -67.615,49.09,0 -67.625,49.08,0 -67.635,49.08,0 -67.645,49.07,0 -67.655,49.07,0 -67.665,49.06,0 -67.675,49.06,0 -67.685,49.05,0 -67.695,49.06,0 -67.7,49.055,0 -67.7,49.045,0 -67.705,49.04,0 -67.725,49.04,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.595,49.22,0 -67.6,49.215,0 -67.595,49.21,0 -67.59,49.215,0 -67.595,49.22,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.595,49.2,0 -67.6,49.195,0 -67.595,49.19,0 -67.59,49.195,0 -67.595,49.2,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.465,49.22,0 -67.47,49.215,0 -67.47,49.205,0 -67.465,49.2,0 -67.46,49.205,0 -67.46,49.215,0 -67.465,49.22,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.525,49.2,0 -67.53,49.195,0 -67.53,49.185,0 -67.525,49.18,0 -67.52,49.185,0 -67.52,49.195,0 -67.525,49.2,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.485,49.21,0 -67.505,49.21,0 -67.51,49.205,0 -67.505,49.2,0 -67.485,49.2,0 -67.48,49.205,0 -67.485,49.21,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 2</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.975,49.06,0 -68,49.06,0 -68,49.035,0 -67.995,49.04,0 -67.975,49.04,0 -67.97,49.045,0 -67.97,49.055,0 -67.975,49.06,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 3</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.005,49.04,0 -67,49.04,0 -67,49.08,0 -67.025,49.08,0 -67.03,49.075,0 -67.03,49.065,0 -67.035,49.06,0 -67.045,49.07,0 -67.055,49.06,0 -67.075,49.06,0 -67.095,49.04,0 -67.105,49.05,0 -67.115,49.04,0 -67.135,49.04,0 -67.145,49.03,0 -67.175,49.03,0 -67.195,49.01,0 -67.215,49.01,0 -67.225,49,0 -67.135,49,0 -67.125,49.01,0 -67.085,49.01,0 -67.075,49.02,0 -67.045,49.02,0 -67.035,49.03,0 -67.015,49.03,0 -67.005,49.04,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 4</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -67.245,49,0 -67.225,49,0 -67.235,49.01,0 -67.245,49,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)</name>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 1</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.005,50,0 -66.065,50,0 -66.07,49.995,0 -66.065,49.99,0 -66.045,49.99,0 -66.035,49.98,0 -66.005,49.98,0 -66,49.985,0 -66,49.995,0 -66.005,50,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 2</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.015,49.9,0 -66.035,49.9,0 -66.045,49.91,0 -66.065,49.91,0 -66.085,49.93,0 -66.095,49.93,0 -66.115,49.95,0 -66.125,49.95,0 -66.155,49.98,0 -66.165,49.98,0 -66.185,50,0 -66.255,50,0 -66.26,49.995,0 -66.255,49.99,0 -66.235,49.99,0 -66.23,49.985,0 -66.23,49.975,0 -66.225,49.97,0 -66.205,49.97,0 -66.2,49.965,0 -66.2,49.955,0 -66.195,49.95,0 -66.175,49.95,0 -66.17,49.945,0 -66.17,49.935,0 -66.155,49.92,0 -66.135,49.92,0 -66.13,49.915,0 -66.13,49.905,0 -66.125,49.9,0 -66.105,49.9,0 -66.095,49.89,0 -66.075,49.89,0 -66.065,49.88,0 -66.035,49.88,0 -66.025,49.87,0 -66.005,49.87,0 -66,49.875,0 -66,49.885,0 -66.015,49.9,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 3</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.355,50,0 -66.36,49.995,0 -66.355,49.99,0 -66.35,49.995,0 -66.355,50,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 4</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.475,50,0 -66.485,50,0 -66.49,49.995,0 -66.485,49.99,0 -66.475,49.99,0 -66.47,49.995,0 -66.475,50,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 5</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.525,50,0 -66.53,49.995,0 -66.525,49.99,0 -66.515,49.99,0 -66.51,49.995,0 -66.515,50,0 -66.525,50,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 6</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.99,49.725,0 -67,49.715,0 -67,49.645,0 -66.99,49.655,0 -66.99,49.665,0 -66.97,49.685,0 -66.97,49.695,0 -66.95,49.715,0 -66.95,49.725,0 -66.92,49.755,0 -66.92,49.765,0 -66.9,49.785,0 -66.9,49.815,0 -66.895,49.82,0 -66.875,49.82,0 -66.87,49.825,0 -66.88,49.835,0 -66.865,49.85,0 -66.855,49.85,0 -66.84,49.835,0 -66.85,49.825,0 -66.85,49.815,0 -66.87,49.795,0 -66.86,49.785,0 -66.87,49.775,0 -66.87,49.765,0 -66.89,49.745,0 -66.89,49.735,0 -66.92,49.705,0 -66.92,49.695,0 -66.94,49.675,0 -66.94,49.665,0 -66.955,49.65,0 -66.965,49.65,0 -66.99,49.625,0 -66.99,49.615,0 -67,49.605,0 -67,49.475,0 -66.99,49.485,0 -66.99,49.495,0 -66.985,49.5,0 -66.965,49.5,0 -66.96,49.505,0 -66.96,49.515,0 -66.945,49.53,0 -66.935,49.52,0 -66.93,49.525,0 -66.93,49.535,0 -66.905,49.56,0 -66.895,49.56,0 -66.88,49.575,0 -66.88,49.585,0 -66.865,49.6,0 -66.855,49.6,0 -66.825,49.63,0 -66.815,49.63,0 -66.8,49.645,0 -66.8,49.655,0 -66.785,49.67,0 -66.775,49.66,0 -66.77,49.665,0 -66.77,49.675,0 -66.745,49.7,0 -66.735,49.7,0 -66.72,49.715,0 -66.72,49.725,0 -66.705,49.74,0 -66.695,49.74,0 -66.655,49.78,0 -66.645,49.78,0 -66.64,49.785,0 -66.64,49.795,0 -66.625,49.81,0 -66.615,49.81,0 -66.575,49.85,0 -66.565,49.85,0 -66.55,49.865,0 -66.55,49.875,0 -66.545,49.88,0 -66.525,49.88,0 -66.5,49.855,0 -66.52,49.835,0 -66.52,49.825,0 -66.525,49.82,0 -66.545,49.82,0 -66.55,49.815,0 -66.55,49.805,0 -66.575,49.78,0 -66.585,49.78,0 -66.6,49.765,0 -66.6,49.755,0 -66.615,49.74,0 -66.625,49.74,0 -66.655,49.71,0 -66.665,49.71,0 -66.695,49.68,0 -66.705,49.68,0 -66.72,49.665,0 -66.72,49.655,0 -66.735,49.64,0 -66.745,49.64,0 -66.77,49.615,0 -66.77,49.605,0 -66.775,49.6,0 -66.795,49.6,0 -66.8,49.595,0 -66.8,49.585,0 -66.815,49.57,0 -66.825,49.58,0 -66.83,49.575,0 -66.83,49.565,0 -66.855,49.54,0 -66.865,49.54,0 -66.88,49.525,0 -66.88,49.515,0 -66.895,49.5,0 -66.905,49.5,0 -66.935,49.47,0 -66.945,49.47,0 -66.96,49.455,0 -66.96,49.445,0 -66.975,49.43,0 -66.985,49.43,0 -67,49.415,0 -67,49.335,0 -66.995,49.33,0 -66.99,49.335,0 -66.99,49.345,0 -66.985,49.35,0 -66.955,49.35,0 -66.945,49.36,0 -66.935,49.36,0 -66.925,49.37,0 -66.895,49.37,0 -66.885,49.38,0 -66.855,49.38,0 -66.845,49.39,0 -66.835,49.39,0 -66.825,49.4,0 -66.795,49.4,0 -66.785,49.41,0 -66.755,49.41,0 -66.745,49.42,0 -66.725,49.42,0 -66.715,49.43,0 -66.705,49.42,0 -66.695,49.43,0 -66.665,49.43,0 -66.645,49.45,0 -66.625,49.45,0 -66.615,49.46,0 -66.605,49.45,0 -66.595,49.46,0 -66.575,49.46,0 -66.565,49.47,0 -66.535,49.47,0 -66.525,49.48,0 -66.515,49.48,0 -66.505,49.49,0 -66.475,49.49,0 -66.465,49.5,0 -66.435,49.5,0 -66.425,49.51,0 -66.385,49.51,0 -66.365,49.53,0 -66.335,49.53,0 -66.325,49.54,0 -66.305,49.54,0 -66.295,49.55,0 -66.285,49.54,0 -66.275,49.55,0 -66.245,49.55,0 -66.235,49.56,0 -66.205,49.56,0 -66.2,49.565,0 -66.2,49.575,0 -66.195,49.58,0 -66.185,49.57,0 -66.175,49.58,0 -66.145,49.58,0 -66.135,49.59,0 -66.115,49.59,0 -66.105,49.6,0 -66.095,49.59,0 -66.075,49.61,0 -66.065,49.61,0 -66.055,49.6,0 -66.05,49.605,0 -66.05,49.615,0 -66.045,49.62,0 -66.015,49.62,0 -66,49.635,0 -66,49.665,0 -66.005,49.67,0 -66.025,49.67,0 -66.03,49.665,0 -66.03,49.655,0 -66.035,49.65,0 -66.045,49.66,0 -66.055,49.65,0 -66.085,49.65,0 -66.095,49.64,0 -66.125,49.64,0 -66.135,49.63,0 -66.145,49.63,0 -66.155,49.62,0 -66.185,49.62,0 -66.195,49.61,0 -66.215,49.61,0 -66.225,49.6,0 -66.255,49.6,0 -66.265,49.59,0 -66.275,49.6,0 -66.28,49.595,0 -66.28,49.585,0 -66.285,49.58,0 -66.315,49.58,0 -66.325,49.57,0 -66.335,49.58,0 -66.345,49.57,0 -66.365,49.57,0 -66.375,49.56,0 -66.405,49.56,0 -66.415,49.55,0 -66.425,49.55,0 -66.435,49.54,0 -66.465,49.54,0 -66.475,49.53,0 -66.505,49.53,0 -66.515,49.52,0 -66.545,49.52,0 -66.555,49.51,0 -66.565,49.51,0 -66.575,49.5,0 -66.605,49.5,0 -66.615,49.49,0 -66.655,49.49,0 -66.665,49.48,0 -66.675,49.48,0 -66.685,49.47,0 -66.695,49.48,0 -66.705,49.47,0 -66.735,49.47,0 -66.74,49.465,0 -66.74,49.455,0 -66.745,49.45,0 -66.755,49.46,0 -66.765,49.45,0 -66.795,49.45,0 -66.805,49.44,0 -66.825,49.44,0 -66.835,49.43,0 -66.855,49.43,0 -66.865,49.42,0 -66.885,49.42,0 -66.895,49.41,0 -66.925,49.41,0 -66.935,49.4,0 -66.955,49.4,0 -66.96,49.405,0 -66.945,49.42,0 -66.935,49.42,0 -66.92,49.435,0 -66.92,49.445,0 -66.915,49.45,0 -66.895,49.45,0 -66.89,49.455,0 -66.89,49.465,0 -66.865,49.49,0 -66.855,49.49,0 -66.84,49.505,0 -66.84,49.515,0 -66.825,49.53,0 -66.815,49.53,0 -66.785,49.56,0 -66.775,49.56,0 -66.76,49.575,0 -66.76,49.585,0 -66.745,49.6,0 -66.735,49.59,0 -66.73,49.595,0 -66.73,49.605,0 -66.705,49.63,0 -66.695,49.63,0 -66.67,49.655,0 -66.67,49.665,0 -66.665,49.67,0 -66.645,49.67,0 -66.64,49.675,0 -66.64,49.685,0 -66.625,49.7,0 -66.615,49.7,0 -66.585,49.73,0 -66.575,49.73,0 -66.56,49.745,0 -66.56,49.755,0 -66.545,49.77,0 -66.535,49.77,0 -66.51,49.795,0 -66.51,49.805,0 -66.505,49.81,0 -66.485,49.81,0 -66.48,49.815,0 -66.48,49.825,0 -66.465,49.84,0 -66.455,49.84,0 -66.435,49.86,0 -66.425,49.86,0 -66.415,49.85,0 -66.395,49.85,0 -66.385,49.84,0 -66.375,49.85,0 -66.365,49.85,0 -66.355,49.84,0 -66.335,49.84,0 -66.325,49.83,0 -66.315,49.83,0 -66.31,49.835,0 -66.31,49.845,0 -66.315,49.85,0 -66.335,49.85,0 -66.345,49.86,0 -66.375,49.86,0 -66.38,49.865,0 -66.38,49.875,0 -66.385,49.88,0 -66.395,49.88,0 -66.4,49.885,0 -66.39,49.895,0 -66.39,49.905,0 -66.375,49.92,0 -66.365,49.92,0 -66.335,49.95,0 -66.325,49.95,0 -66.3,49.975,0 -66.3,49.985,0 -66.295,49.99,0 -66.275,49.99,0 -66.27,49.995,0 -66.275,50,0 -66.325,50,0 -66.365,49.96,0 -66.375,49.96,0 -66.4,49.935,0 -66.4,49.925,0 -66.405,49.92,0 -66.425,49.92,0 -66.43,49.915,0 -66.43,49.905,0 -66.435,49.9,0 -66.445,49.91,0 -66.465,49.91,0 -66.48,49.925,0 -66.46,49.945,0 -66.46,49.955,0 -66.455,49.96,0 -66.435,49.96,0 -66.43,49.965,0 -66.43,49.975,0 -66.425,49.98,0 -66.405,49.98,0 -66.395,49.99,0 -66.385,49.99,0 -66.38,49.995,0 -66.385,50,0 -66.455,50,0 -66.485,49.97,0 -66.495,49.97,0 -66.515,49.95,0 -66.525,49.95,0 -66.53,49.955,0 -66.53,49.965,0 -66.535,49.97,0 -66.565,49.97,0 -66.57,49.975,0 -66.555,49.99,0 -66.545,49.99,0 -66.54,49.995,0 -66.545,50,0 -66.855,50,0 -66.875,49.98,0 -66.885,49.98,0 -66.89,49.975,0 -66.89,49.965,0 -66.885,49.96,0 -66.875,49.96,0 -66.865,49.97,0 -66.855,49.97,0 -66.85,49.965,0 -66.85,49.955,0 -66.855,49.95,0 -66.865,49.95,0 -66.87,49.945,0 -66.86,49.935,0 -66.875,49.92,0 -66.885,49.92,0 -66.89,49.915,0 -66.89,49.885,0 -66.92,49.855,0 -66.92,49.845,0 -66.94,49.825,0 -66.94,49.815,0 -66.97,49.785,0 -66.97,49.775,0 -66.96,49.765,0 -66.965,49.76,0 -66.985,49.76,0 -66.99,49.755,0 -66.98,49.745,0 -66.99,49.735,0 -66.99,49.725,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.965,49.56,0 -66.97,49.555,0 -66.965,49.55,0 -66.96,49.555,0 -66.965,49.56,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.92,49.605,0 -66.94,49.585,0 -66.94,49.575,0 -66.935,49.57,0 -66.92,49.585,0 -66.92,49.595,0 -66.895,49.62,0 -66.885,49.62,0 -66.87,49.635,0 -66.87,49.645,0 -66.855,49.66,0 -66.845,49.65,0 -66.84,49.655,0 -66.84,49.665,0 -66.815,49.69,0 -66.805,49.69,0 -66.79,49.705,0 -66.79,49.715,0 -66.785,49.72,0 -66.765,49.72,0 -66.76,49.725,0 -66.76,49.735,0 -66.745,49.75,0 -66.735,49.75,0 -66.71,49.775,0 -66.71,49.785,0 -66.705,49.79,0 -66.685,49.79,0 -66.68,49.795,0 -66.68,49.805,0 -66.665,49.82,0 -66.655,49.82,0 -66.615,49.86,0 -66.605,49.86,0 -66.59,49.875,0 -66.59,49.885,0 -66.58,49.895,0 -66.595,49.91,0 -66.615,49.91,0 -66.625,49.9,0 -66.635,49.9,0 -66.645,49.89,0 -66.655,49.9,0 -66.66,49.895,0 -66.66,49.865,0 -66.665,49.86,0 -66.675,49.86,0 -66.705,49.83,0 -66.715,49.83,0 -66.735,49.81,0 -66.745,49.81,0 -66.76,49.795,0 -66.75,49.785,0 -66.76,49.775,0 -66.76,49.765,0 -66.765,49.76,0 -66.775,49.76,0 -66.785,49.77,0 -66.805,49.75,0 -66.815,49.75,0 -66.85,49.715,0 -66.85,49.705,0 -66.87,49.685,0 -66.87,49.675,0 -66.9,49.645,0 -66.9,49.635,0 -66.92,49.615,0 -66.92,49.605,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.755,49.9,0 -66.76,49.895,0 -66.755,49.89,0 -66.75,49.895,0 -66.755,49.9,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.755,49.88,0 -66.76,49.875,0 -66.76,49.855,0 -66.755,49.85,0 -66.74,49.865,0 -66.755,49.88,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.395,49.87,0 -66.4,49.865,0 -66.395,49.86,0 -66.39,49.865,0 -66.395,49.87,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 7</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.995,49.31,0 -67,49.31,0 -67,49.25,0 -66.965,49.25,0 -66.955,49.26,0 -66.915,49.26,0 -66.905,49.27,0 -66.895,49.26,0 -66.885,49.27,0 -66.855,49.27,0 -66.845,49.28,0 -66.835,49.27,0 -66.825,49.27,0 -66.815,49.28,0 -66.795,49.28,0 -66.785,49.29,0 -66.725,49.29,0 -66.715,49.3,0 -66.685,49.3,0 -66.675,49.31,0 -66.665,49.3,0 -66.655,49.3,0 -66.645,49.31,0 -66.575,49.31,0 -66.565,49.32,0 -66.555,49.32,0 -66.545,49.33,0 -66.535,49.32,0 -66.525,49.33,0 -66.515,49.33,0 -66.505,49.32,0 -66.495,49.33,0 -66.465,49.33,0 -66.455,49.34,0 -66.395,49.34,0 -66.385,49.35,0 -66.365,49.35,0 -66.355,49.36,0 -66.345,49.35,0 -66.335,49.35,0 -66.325,49.36,0 -66.315,49.35,0 -66.305,49.36,0 -66.275,49.36,0 -66.265,49.37,0 -66.215,49.37,0 -66.205,49.38,0 -66.175,49.38,0 -66.165,49.39,0 -66.155,49.38,0 -66.145,49.39,0 -66.135,49.39,0 -66.125,49.38,0 -66.115,49.39,0 -66.075,49.39,0 -66.065,49.4,0 -66.055,49.39,0 -66.045,49.4,0 -66.025,49.4,0 -66.015,49.41,0 -66.005,49.41,0 -66,49.415,0 -66,49.455,0 -66.005,49.46,0 -66.025,49.46,0 -66.035,49.45,0 -66.045,49.46,0 -66.055,49.46,0 -66.065,49.45,0 -66.095,49.45,0 -66.105,49.44,0 -66.125,49.44,0 -66.135,49.43,0 -66.145,49.44,0 -66.155,49.44,0 -66.165,49.43,0 -66.175,49.44,0 -66.185,49.43,0 -66.215,49.43,0 -66.225,49.42,0 -66.285,49.42,0 -66.295,49.41,0 -66.315,49.41,0 -66.325,49.4,0 -66.335,49.41,0 -66.345,49.41,0 -66.355,49.4,0 -66.365,49.41,0 -66.375,49.4,0 -66.405,49.4,0 -66.415,49.39,0 -66.435,49.39,0 -66.445,49.38,0 -66.455,49.38,0 -66.465,49.39,0 -66.475,49.38,0 -66.505,49.38,0 -66.515,49.37,0 -66.525,49.38,0 -66.535,49.38,0 -66.545,49.37,0 -66.575,49.37,0 -66.585,49.36,0 -66.655,49.36,0 -66.665,49.35,0 -66.695,49.35,0 -66.705,49.34,0 -66.735,49.34,0 -66.74,49.345,0 -66.735,49.35,0 -66.725,49.35,0 -66.715,49.36,0 -66.685,49.36,0 -66.675,49.37,0 -66.655,49.37,0 -66.645,49.38,0 -66.635,49.37,0 -66.625,49.38,0 -66.615,49.38,0 -66.605,49.39,0 -66.595,49.39,0 -66.585,49.4,0 -66.575,49.39,0 -66.565,49.4,0 -66.535,49.4,0 -66.525,49.41,0 -66.505,49.41,0 -66.495,49.42,0 -66.465,49.42,0 -66.455,49.43,0 -66.445,49.42,0 -66.435,49.43,0 -66.415,49.43,0 -66.395,49.45,0 -66.385,49.44,0 -66.375,49.45,0 -66.365,49.45,0 -66.355,49.46,0 -66.315,49.46,0 -66.305,49.47,0 -66.275,49.47,0 -66.265,49.48,0 -66.255,49.48,0 -66.245,49.49,0 -66.235,49.49,0 -66.225,49.5,0 -66.215,49.49,0 -66.205,49.5,0 -66.175,49.5,0 -66.165,49.51,0 -66.125,49.51,0 -66.105,49.53,0 -66.075,49.53,0 -66.065,49.54,0 -66.045,49.54,0 -66.035,49.55,0 -66.025,49.54,0 -66.015,49.55,0 -66.005,49.55,0 -66,49.555,0 -66,49.585,0 -66.015,49.6,0 -66.025,49.59,0 -66.035,49.59,0 -66.045,49.58,0 -66.055,49.58,0 -66.065,49.57,0 -66.075,49.58,0 -66.085,49.57,0 -66.095,49.57,0 -66.105,49.56,0 -66.115,49.57,0 -66.125,49.56,0 -66.145,49.56,0 -66.155,49.55,0 -66.175,49.55,0 -66.185,49.54,0 -66.205,49.54,0 -66.215,49.53,0 -66.245,49.53,0 -66.255,49.52,0 -66.285,49.52,0 -66.295,49.51,0 -66.305,49.51,0 -66.315,49.5,0 -66.345,49.5,0 -66.355,49.49,0 -66.385,49.49,0 -66.395,49.48,0 -66.415,49.48,0 -66.425,49.47,0 -66.435,49.48,0 -66.455,49.46,0 -66.475,49.46,0 -66.485,49.45,0 -66.495,49.46,0 -66.505,49.45,0 -66.535,49.45,0 -66.545,49.44,0 -66.575,49.44,0 -66.585,49.43,0 -66.605,49.43,0 -66.615,49.42,0 -66.635,49.42,0 -66.645,49.41,0 -66.665,49.41,0 -66.675,49.4,0 -66.685,49.41,0 -66.695,49.4,0 -66.705,49.4,0 -66.715,49.39,0 -66.725,49.4,0 -66.735,49.39,0 -66.755,49.39,0 -66.765,49.38,0 -66.785,49.38,0 -66.795,49.37,0 -66.815,49.37,0 -66.825,49.36,0 -66.835,49.36,0 -66.845,49.35,0 -66.855,49.36,0 -66.865,49.35,0 -66.895,49.35,0 -66.905,49.34,0 -66.925,49.34,0 -66.935,49.33,0 -66.965,49.33,0 -66.975,49.32,0 -66.985,49.32,0 -66.995,49.31,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.775,49.34,0 -66.78,49.335,0 -66.775,49.33,0 -66.77,49.335,0 -66.775,49.34,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 8</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.995,49.22,0 -67,49.215,0 -67,49.145,0 -66.995,49.14,0 -66.985,49.15,0 -66.975,49.15,0 -66.965,49.16,0 -66.955,49.15,0 -66.945,49.16,0 -66.925,49.16,0 -66.915,49.17,0 -66.885,49.17,0 -66.875,49.18,0 -66.865,49.17,0 -66.855,49.18,0 -66.845,49.18,0 -66.835,49.19,0 -66.795,49.19,0 -66.785,49.2,0 -66.755,49.2,0 -66.745,49.21,0 -66.715,49.21,0 -66.705,49.22,0 -66.685,49.22,0 -66.675,49.23,0 -66.665,49.22,0 -66.655,49.23,0 -66.595,49.23,0 -66.585,49.24,0 -66.565,49.24,0 -66.555,49.25,0 -66.525,49.25,0 -66.515,49.26,0 -66.505,49.25,0 -66.495,49.25,0 -66.485,49.26,0 -66.475,49.25,0 -66.465,49.26,0 -66.445,49.26,0 -66.435,49.27,0 -66.405,49.27,0 -66.395,49.28,0 -66.385,49.28,0 -66.375,49.27,0 -66.365,49.28,0 -66.335,49.28,0 -66.325,49.29,0 -66.285,49.29,0 -66.275,49.3,0 -66.265,49.29,0 -66.255,49.3,0 -66.235,49.3,0 -66.225,49.31,0 -66.22,49.305,0 -66.22,49.295,0 -66.215,49.29,0 -66.205,49.29,0 -66.2,49.295,0 -66.21,49.305,0 -66.205,49.31,0 -66.175,49.31,0 -66.165,49.32,0 -66.155,49.31,0 -66.145,49.31,0 -66.135,49.32,0 -66.105,49.32,0 -66.095,49.33,0 -66.085,49.32,0 -66.075,49.32,0 -66.065,49.33,0 -66.045,49.33,0 -66.035,49.34,0 -66.025,49.33,0 -66.015,49.34,0 -66.005,49.34,0 -66,49.345,0 -66,49.375,0 -66.015,49.39,0 -66.025,49.38,0 -66.035,49.38,0 -66.045,49.39,0 -66.055,49.38,0 -66.085,49.38,0 -66.095,49.37,0 -66.115,49.37,0 -66.125,49.36,0 -66.135,49.36,0 -66.145,49.37,0 -66.155,49.36,0 -66.185,49.36,0 -66.195,49.35,0 -66.205,49.36,0 -66.215,49.36,0 -66.225,49.35,0 -66.235,49.36,0 -66.245,49.35,0 -66.255,49.35,0 -66.265,49.34,0 -66.335,49.34,0 -66.345,49.33,0 -66.355,49.33,0 -66.365,49.34,0 -66.385,49.32,0 -66.395,49.33,0 -66.405,49.33,0 -66.415,49.32,0 -66.445,49.32,0 -66.455,49.31,0 -66.495,49.31,0 -66.505,49.3,0 -66.565,49.3,0 -66.575,49.29,0 -66.605,49.29,0 -66.615,49.28,0 -66.665,49.28,0 -66.675,49.27,0 -66.685,49.28,0 -66.695,49.27,0 -66.725,49.27,0 -66.735,49.26,0 -66.785,49.26,0 -66.795,49.25,0 -66.825,49.25,0 -66.835,49.24,0 -66.845,49.25,0 -66.855,49.25,0 -66.865,49.24,0 -66.895,49.24,0 -66.905,49.23,0 -66.965,49.23,0 -66.975,49.22,0 -66.995,49.22,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <Snippet maxLines="0"> </Snippet>
+        <description>&lt;html&gt;&lt;table border="1"&gt;
+&lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;Large-ship routes, 2024-2025 (AIS, fairways, S-band racons)&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;&lt;br&gt;&lt;/br&gt;&lt;/html&gt;
+</description>
+        <name>Part 9</name>
+        <Style>
+          <LineStyle>
+            <color>ff000000</color>
+          </LineStyle>
+          <PolyStyle>
+            <color>591a54d9</color>
+            <fill>1</fill>
+            <outline>1</outline>
+          </PolyStyle>
+        </Style>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.995,49.08,0 -67,49.08,0 -67,49.04,0 -66.975,49.04,0 -66.965,49.05,0 -66.955,49.04,0 -66.945,49.05,0 -66.935,49.05,0 -66.925,49.06,0 -66.915,49.06,0 -66.905,49.07,0 -66.875,49.07,0 -66.865,49.08,0 -66.845,49.08,0 -66.835,49.09,0 -66.825,49.08,0 -66.815,49.09,0 -66.785,49.09,0 -66.775,49.1,0 -66.765,49.1,0 -66.755,49.11,0 -66.745,49.11,0 -66.735,49.12,0 -66.695,49.12,0 -66.685,49.13,0 -66.655,49.13,0 -66.645,49.14,0 -66.605,49.14,0 -66.595,49.15,0 -66.585,49.15,0 -66.575,49.16,0 -66.565,49.15,0 -66.555,49.16,0 -66.525,49.16,0 -66.515,49.17,0 -66.495,49.17,0 -66.485,49.18,0 -66.475,49.17,0 -66.455,49.19,0 -66.445,49.18,0 -66.435,49.18,0 -66.425,49.19,0 -66.405,49.19,0 -66.395,49.2,0 -66.375,49.2,0 -66.365,49.21,0 -66.325,49.21,0 -66.315,49.22,0 -66.275,49.22,0 -66.265,49.23,0 -66.235,49.23,0 -66.225,49.24,0 -66.185,49.24,0 -66.175,49.25,0 -66.165,49.25,0 -66.155,49.24,0 -66.145,49.25,0 -66.105,49.25,0 -66.095,49.26,0 -66.085,49.25,0 -66.075,49.26,0 -66.065,49.26,0 -66.055,49.25,0 -66.045,49.26,0 -66.035,49.26,0 -66.025,49.25,0 -66.015,49.26,0 -66.005,49.26,0 -66,49.265,0 -66,49.285,0 -66.005,49.29,0 -66.015,49.29,0 -66.02,49.295,0 -66.015,49.3,0 -66.005,49.3,0 -66,49.305,0 -66.005,49.31,0 -66.055,49.31,0 -66.06,49.305,0 -66.06,49.285,0 -66.065,49.28,0 -66.075,49.29,0 -66.085,49.28,0 -66.125,49.28,0 -66.135,49.27,0 -66.145,49.28,0 -66.155,49.28,0 -66.165,49.27,0 -66.285,49.27,0 -66.295,49.26,0 -66.315,49.26,0 -66.325,49.25,0 -66.335,49.26,0 -66.35,49.245,0 -66.35,49.235,0 -66.355,49.23,0 -66.36,49.235,0 -66.36,49.245,0 -66.365,49.25,0 -66.385,49.25,0 -66.39,49.245,0 -66.38,49.235,0 -66.385,49.23,0 -66.405,49.23,0 -66.415,49.22,0 -66.425,49.23,0 -66.435,49.23,0 -66.445,49.22,0 -66.465,49.22,0 -66.475,49.21,0 -66.505,49.21,0 -66.515,49.2,0 -66.525,49.21,0 -66.535,49.2,0 -66.555,49.2,0 -66.565,49.19,0 -66.575,49.19,0 -66.585,49.2,0 -66.595,49.19,0 -66.625,49.19,0 -66.645,49.17,0 -66.685,49.17,0 -66.695,49.16,0 -66.705,49.16,0 -66.715,49.17,0 -66.725,49.16,0 -66.755,49.16,0 -66.765,49.15,0 -66.795,49.15,0 -66.805,49.14,0 -66.825,49.14,0 -66.835,49.13,0 -66.845,49.14,0 -66.855,49.13,0 -66.885,49.13,0 -66.895,49.12,0 -66.905,49.12,0 -66.915,49.11,0 -66.935,49.11,0 -66.945,49.1,0 -66.955,49.1,0 -66.965,49.09,0 -66.985,49.09,0 -66.995,49.08,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+          <innerBoundaryIs>
+            <LinearRing>
+              <coordinates> -66.035,49.3,0 -66.04,49.295,0 -66.04,49.285,0 -66.035,49.28,0 -66.03,49.285,0 -66.03,49.295,0 -66.035,49.3,0</coordinates>
+            </LinearRing>
+          </innerBoundaryIs>
         </Polygon>
       </Placemark>
     </Folder>
