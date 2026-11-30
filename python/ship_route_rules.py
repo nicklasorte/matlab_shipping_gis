@@ -40,6 +40,8 @@ import ship_island_routes as isl  # noqa: E402
 
 OUT = os.path.join(ROOT, "outputs", PER.TAG, "islands")
 TIF = os.path.join(ROOT, "data", "ref", "ais-transit-count-2024.tif")
+if not os.path.isfile(TIF):   # not committed (size); read the public NOAA/BOEM file over HTTP instead (red team RT-13)
+    TIF = "/vsicurl/https://ocmgeodatastor1.blob.core.windows.net/marinecadastre/ais/aistransit/ais-transit-count-2024.tif"
 HUB = {"hawaii": "Honolulu", "prusvi": "San Juan", "alaska": "Valdez", "alaska180": "Valdez"}
 TO_LL = Transformer.from_crs(3857, 4326, always_xy=True)
 TO_M = Transformer.from_crs(4326, 3857, always_xy=True)

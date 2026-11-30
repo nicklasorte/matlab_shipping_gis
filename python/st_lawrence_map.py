@@ -1,8 +1,19 @@
-"""Map for the St. Lawrence screen. Usage: edit S to your Natural Earth folder, then python3 python/st_lawrence_map.py"""
+"""Map for the St. Lawrence screen.
+
+Usage: python3 python/st_lawrence_map.py <Natural Earth folder>
+The folder must hold ne_10m_admin_0_countries_lakes.shp (Natural Earth 1:10m Admin 0 countries with lakes).
+Paths are arguments, not hardcoded (red team RT-13).
+"""
+import os, sys
 import geopandas as gpd, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt, warnings; warnings.filterwarnings('ignore')
-S='/tmp/claude-0/-home-claude/0fbc8e62-ca92-5ab2-a790-43caebffdfdc/scratchpad/'
-R='/home/claude/matlab_shipping_gis/outputs/'
-c=gpd.read_file(S+'ne/ne_10m_admin_0_countries_lakes.shp').cx[-75:-64,43:50]
+if len(sys.argv) != 2:
+    sys.exit(__doc__)
+S = sys.argv[1]
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'outputs') + os.sep
+ne = os.path.join(S, 'ne_10m_admin_0_countries_lakes.shp')
+if not os.path.isfile(ne):
+    sys.exit(f'st_lawrence_map: {ne} not found')
+c=gpd.read_file(ne).cx[-75:-64,43:50]
 z=gpd.read_file(R+'2024_2025/shipping_zone_2024_2025_ships_100km_land.shp').to_crs(4326).cx[-75:-64,43:50]
 s=pd.read_csv(R+'foreign_waterways/st_lawrence_source_cells_rev1.csv')
 fig,ax=plt.subplots(figsize=(7,6),dpi=150)
