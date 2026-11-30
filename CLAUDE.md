@@ -82,7 +82,7 @@ That file is the handoff between sessions and between Claude Code and chat.
   9,278 / 9,278; Alaska 90,926 / 181,074 / 319,271 (25 / 50 / 100 km); Guam and the Northern Mariana Islands 872 / 872 / 872 km² with `cnmi_links=true` (531 / 647 / 647 without). A rerun
   that changes these needs a reason and a paper update. The decision table is
   `outputs/decision_table_rev1.csv` (`python3 python/decision_table.py
-  outputs/rerun_logs_20261120`).
+  outputs/rerun_logs_20261120 outputs/rerun_logs_20261121`; it exits with an error if a run log is missing).
 - **AIS:** MarineCadastre daily `.csv.zst`, 104 Wednesdays (52 each in 2024
   and 2025; Alaska uses 2018–2019). Large AIS downloads and MATLAB runs happen
   on Nick's Mac (`~/github-runs/matlab_shipping_gis`).

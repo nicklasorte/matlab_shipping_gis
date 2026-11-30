@@ -100,6 +100,16 @@ def discrete(lat, lon, grid=None):
     dividing by 0.01 instead differed in 22 boundary pairs.
     """
     cpd = round(1 / CELL_DEG)
+    if grid == "alaska180":
+        # Bin on the 0-360 Alaska grid, then shift the columns, the same path that made the committed
+        # -180 caches (python/alaska_grid_to_180.py). Binning on -180..-129 directly differs by one column
+        # for longitudes exactly on a grid line, because (lon + 180)*100 and (lon + 360 - 172)*100 round
+        # differently in floating point (red team RT-08). MATLAB's check_known_answer_rev1 bins on the
+        # -180 grid directly, so MATLAB and Python can differ for such reports (about 2.5e-5 of them).
+        row, col, ok = discrete(lat, lon, "alaska")
+        shift = round((GRIDS["alaska180"][1][0] + 360 - GRIDS["alaska"][1][0]) * cpd)
+        col = col - shift
+        return row, col, ok & (col >= 1)
     la, lo = GRIDS[grid] if grid else (LATLIM, LONLIM)
     nr, nc = grid_size(grid)
     if lo[1] > 180:   # grid given in 0-360 longitude (Alaska)
@@ -164,8 +174,11 @@ def process_stream(stream, filters, grids=(None,)):
             for g in grids:
                 a = acc[(g, k)]
                 row, colx, ok = discrete(lat, lon, g)
-                a["rows"] += int(ok.sum()) if g else int(good.sum())
-                a["mmsi"].update(np.unique(mmsi[ok] if g else mmsi).tolist())
+                # num_row_kept and num_mmsi_kept count every kept report and ship, whatever the grid, as
+                # MATLAB ais_large_ship_cells_rev1.m:86 does (red team RT-09). Regional caches built before
+                # 2026-11-30 hold in-grid counts in these two fields; no paper number reads them.
+                a["rows"] += int(good.sum())
+                a["mmsi"].update(np.unique(mmsi).tolist())
                 cell = row[ok] + (colx[ok] - 1) * grid_size(g)[0]
                 a["pairs"].append(np.unique(np.column_stack([cell, mmsi[ok]]), axis=0))
     out = {}
