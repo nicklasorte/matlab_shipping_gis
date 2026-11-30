@@ -192,3 +192,24 @@ Five candidate findings were dropped: "the paper never mentions population" stat
 ## Outside scope: for the EMC paper
 
 RT-03's conflict reaches the EMC working paper: its solid-state cases use Radar No. 3B at 170 kW (M.1460-2 Table 1), about 29 dB above every commercial solid-state S-band data sheet in this repo (200-600 W). If the data sheets are right, the EMC paper's solid-state distances are too long.
+
+## Fix status, November 30, 2026
+
+Fixed on `main` (code commits `1b6a166` and `4598b36`; paper at doc revision 693):
+
+- **RT-01:** November 20 zone files committed (`b8454bc`).
+- **RT-02:** Table 3 St. Lawrence row (doc revision 681).
+- **RT-03 (paper part):** Appendix B now cites ITU-R M.1460-2, states Radar No. 3B (solid-state, 170 kW, eight 20 MHz channels in 2920-3080 MHz) against the 200-600 W data sheets, adds the Annex 3 quote and the 10-50 m antenna height, and scopes "less than 1% of a magnetron's peak power" to the data sheets. **Open for Nick:** which peak power the EMC paper uses.
+- **RT-04, RT-08, RT-09, RT-11, R5MET-8:** code fixes; tests pass (34 Python tests, known-answer case exact, mutation harness 16 of 16).
+- **RT-05:** Guam rule now reads "connects 2 of the 4 ports (3 are within 2 km of a route cell)".
+- **RT-06:** Table 8 "(0%)" now "(−0.4%)".
+- **RT-07:** noise-floor sentence added; "no land … more than D km" softened as a suggestion for Nick (`sg_rbypi0e05f`).
+- **RT-10:** Hawaii 100 km zone now "nearly all (99.95%) of the main islands' land".
+- **RT-13:** no hardcoded session paths; `requirements.txt`; NOAA raster read over HTTP when no local copy (`zstd` settings left as parameters).
+- **RT-15:** SOLAS second-9 GHz option added where the paper says which ships "must carry a 3 GHz radar"; Regulation 19.1.2 (ships built before July 1, 2002) noted.
+- **RT-16:** St. Lawrence text says the zone runs use only cells west of 66° W.
+
+Not done:
+
+- **RT-12:** the passband wording already has an open suggestion (`sg_0z7ud855px`); left for Nick.
+- **RT-14:** "example distance" in the section openers; not yet laid as suggestions.

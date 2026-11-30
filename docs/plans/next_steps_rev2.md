@@ -9,6 +9,19 @@ except where noted) and works alongside
 `docs/plans/technical_review_plan_2026_11_14.md` (Nick's review plan, here
 called workstream V).
 
+## Status, November 30 (end of session)
+
+- Red team review 2026-11-29 merged to `main`; fix status is at the end of
+  `reviews/red-team/2026-11-29-shipping-lanes.md`.
+- Code fixes RT-04, RT-08, RT-09, RT-11, RT-13, R5MET-8; decision table
+  regenerated (no land values changed; Guam base is now `guam_cnmi_links`).
+- Paper at doc revision 693 (plain fixes RT-03, RT-05, RT-06, RT-07, RT-10,
+  RT-15, RT-16; suggestion `sg_rbypi0e05f`); Word copy rebuilt.
+- Open for Nick: EMC paper's Radar No. 3B peak power (170 kW in M.1460-2
+  against 200-600 W data sheets); RT-12 and RT-14 wording; pending
+  suggestions.
+- Nothing running.
+
 ## Where things stand
 
 - Routes and zones are built for four regions and have passed four review
