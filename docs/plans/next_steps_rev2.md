@@ -9,6 +9,14 @@ except where noted) and works alongside
 `docs/plans/technical_review_plan_2026_11_14.md` (Nick's review plan, here
 called workstream V).
 
+## Status, December 9
+
+- Figure 1 high-definition copy: `python3 python/fig01_routes_lower48.py
+  <census_state_shp> <natural_earth_dir> --hd` writes a 600 dpi PNG, PDF, SVG,
+  and the map alone at 600 dpi (`docs/viz_python/fig01_routes_lower48_rev1_*`).
+  The St. Lawrence cells now draw on top of the zone route cells, which hold
+  them since the November 20 run.
+
 ## Status, November 30 (end of session)
 
 - Red team review 2026-11-29 merged to `main`; fix status is at the end of

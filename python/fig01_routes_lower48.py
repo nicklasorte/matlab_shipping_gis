@@ -5,8 +5,11 @@ east to Cabot Strait so the St. Lawrence route shows its whole length. Dark blue
 lower-48 route cells (AIS, charted lanes, racons). Light blue: St. Lawrence cells from
 Canadian and World Bank AIS density (python/st_lawrence_route.py).
 
-Usage: python3 python/fig01_routes_lower48.py <census_state_shp> <natural_earth_dir>
-Writes docs/viz_python/fig01_routes_lower48_rev1.png and .alt.txt.
+Usage: python3 python/fig01_routes_lower48.py <census_state_shp> <natural_earth_dir> [--hd]
+Writes docs/viz_python/fig01_routes_lower48_rev1.png (300 dpi) and .alt.txt. With --hd it also writes
+a high-definition copy: fig01_routes_lower48_rev1_hd.png (600 dpi), .pdf and .svg (vector), and the
+map alone as fig01_routes_lower48_rev1_map_hd.png (600 dpi, no title or source line, as placed in
+the paper, where the caption carries both).
 """
 import os
 import sys
@@ -28,7 +31,7 @@ ALT = ("Map of the lower 48 states with large-ship routes in dark blue along the
        "Atlantic, passing about 55 to 100 km north of Maine.")
 
 
-def main(state_shp, ne_dir):
+def main(state_shp, ne_dir, hd=False):
     st = gpd.read_file(state_shp)
     st = st[~st.STUSPS.isin(["AK", "HI", "PR", "VI", "GU", "MP", "AS"])].to_crs(ALB)
     ne = gpd.read_file(os.path.join(ne_dir, "ne_10m_admin_0_countries_lakes.shp"))
@@ -40,8 +43,9 @@ def main(state_shp, ne_dir):
     ax = fig.add_axes([0.02, 0.10, 0.96, 0.76])
     other.plot(ax=ax, color=OTHER, edgecolor="#C9CBCE", lw=0.25)
     st.plot(ax=ax, color=LAND, edgecolor=LINE, lw=0.3)
-    sl.plot(ax=ax, color=LIGHT, edgecolor=LIGHT, lw=0.35)
     rt.plot(ax=ax, color=DARK, edgecolor=DARK, lw=0.15)
+    # St. Lawrence on top: the zone route file now holds these cells too (decision_variant='' since November 20).
+    sl.plot(ax=ax, color=LIGHT, edgecolor=LIGHT, lw=0.35)
     x0, y0, x1, y1 = rt.total_bounds
     sx0, sy0, sx1, sy1 = sl.total_bounds
     ax.set_xlim(x0 - 40e3, max(x1, sx1) + 40e3)
@@ -65,9 +69,21 @@ def main(state_shp, ne_dir):
     out = os.path.join(ROOT, "docs", "viz_python", "fig01_routes_lower48_rev1")
     fig.savefig(out + ".png", facecolor="white", metadata={"Description": ALT})
     open(out + ".alt.txt", "w").write(ALT + "\n")
+    if hd:
+        fig.savefig(out + "_hd.png", dpi=600, facecolor="white", metadata={"Description": ALT})
+        plt.rcParams["pdf.fonttype"] = 42
+        plt.rcParams["svg.fonttype"] = "none"
+        fig.savefig(out + ".pdf", facecolor="white", metadata={"Subject": ALT})
+        fig.savefig(out + ".svg", facecolor="white", metadata={"Description": ALT})
+        for t in list(fig.texts):   # map alone: drop marking, title, and source line
+            t.remove()
+        bb = ax.get_tightbbox(fig.canvas.get_renderer()).transformed(fig.dpi_scale_trans.inverted())
+        fig.savefig(out + "_map_hd.png", dpi=600, facecolor="white", bbox_inches=bb.padded(0.05),
+                    metadata={"Description": ALT})
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
-        sys.exit("usage: python3 python/fig01_routes_lower48.py <census_state_shp> <natural_earth_dir>")
-    main(*sys.argv[1:])
+    args = [a for a in sys.argv[1:] if a != "--hd"]
+    if len(args) != 2:
+        sys.exit("usage: python3 python/fig01_routes_lower48.py <census_state_shp> <natural_earth_dir> [--hd]")
+    main(*args, hd="--hd" in sys.argv[1:])
