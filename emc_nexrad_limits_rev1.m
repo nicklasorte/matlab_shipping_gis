@@ -56,9 +56,14 @@ function [Lim, Paths, Info] = emc_nexrad_limits_rev1(sites, K, opts)
 %   (function handles that replace ITM and the antenna tables, for
 %   tests), lreq (a precomputed emc_lreq_fixed_ship_rev1 table).
 %
+%   Takeoff angles outside el_grid_deg are clamped to the table edge (the
+%   coupling there is never below the true coupling) and counted in
+%   Info.n_clamped, except a NEXRAD takeoff angle above the table, which
+%   errors, as does any angle beyond 45 deg.
+%
 %   Errors: emc:limits (a path whose ITM loss is more than var_margin_db
-%   below free space, so pruning could drop a binding cell; takeoff angles
-%   outside el_grid_deg).
+%   below free space, so pruning could drop a binding cell; a NEXRAD
+%   takeoff angle above el_grid_deg; any angle beyond 45 deg).
 %   Built-ins: itm_pathloss_rev1 (matlab_itm) for the path loss;
 %   gain_dist_table_rev1 and mag_pair_cdf_rev1 (mutual_antenna_gain) for
 %   the coupling; unique, groupsummary.
@@ -104,9 +109,12 @@ end
 xmax = max(X, [], 1);
 % Antenna coupling dg_t(el_n, el_s).
 dg_fn = opts.dg_fn;
-if isempty(dg_fn)
+use_table = isempty(dg_fn);
+if use_table
     dg_fn = make_dg_fn(opts.mag_pct, opts.el_grid_deg, types);
 end
+g_lo = opts.el_grid_deg(1); g_hi = opts.el_grid_deg(end) - median(diff(opts.el_grid_deg));
+n_clamped = 0;
 % MAG never exceeds the two peak gains, so dg <= 0 bounds every path
 % (exact, if loose, for method A).
 dg_max = zeros(1, numel(types));
@@ -124,7 +132,7 @@ for s = 1:height(sites)
     site = sites(s, :);
     Ks = K(string(K.site_id) == string(site.site_id), :);
     store = table();
-    n_after_a = height(Ks); n_coarse = NaN;
+    n_after_a = height(Ks); n_coarse = NaN; n_clamped = 0;
     if height(Ks) > 0
         compute = @(T) compute_paths(T);
         switch opts.method
@@ -169,8 +177,8 @@ for s = 1:height(sites)
     if height(store) > 0
         status = "evaluated";
     end
-    info_parts{s} = table(string(site.site_id), height(Ks), n_after_a, n_coarse, height(store), min_l_fsl, toc(t0), status, ...
-        VariableNames=["site_id", "n_thinned", "n_after_a", "n_coarse", "n_computed", "min_loss_minus_fsl_db", "seconds", "status"]);
+    info_parts{s} = table(string(site.site_id), height(Ks), n_after_a, n_coarse, height(store), min_l_fsl, n_clamped, toc(t0), status, ...
+        VariableNames=["site_id", "n_thinned", "n_after_a", "n_coarse", "n_computed", "min_loss_minus_fsl_db", "n_clamped", "seconds", "status"]);
 end
 Lim = vertcat(lim_parts{:});
 if isempty(Lim)
@@ -202,7 +210,21 @@ Info = vertcat(info_parts{:});
                 string(Tn.Properties.VariableNames), "stable"));
             for rr = 1:nrel, New.(rel_names(rr)) = Lp(:, rr); end
             New.el_nexrad_deg = el(:, 1); New.el_ship_deg = el(:, 2);
-            dg = dg_fn(el(:, 1), el(:, 2));
+            el_n = el(:, 1); el_s = el(:, 2);
+            if use_table
+                % Takeoff angles beyond the table: the coupling at the table edge
+                % is never lower than the true coupling, so clamp and count them.
+                % Ship (tilt 0, azimuth scan) and NEXRAD below the table: gain falls
+                % monotonically away from the beams. NEXRAD above the table can sit
+                % near a raised beam (up to 19.5 deg), so that is an error.
+                if any(abs(el(:)) > 45) || any(el_n > g_hi)
+                    error("emc:limits", "Site %s: takeoff angles outside the supported range (NEXRAD above %g deg or beyond 45 deg).", ...
+                        string(site.site_id), g_hi);
+                end
+                n_clamped = n_clamped + nnz(el_n < g_lo | el_s < g_lo | el_s > g_hi);
+                el_n = max(el_n, g_lo); el_s = min(max(el_s, g_lo), g_hi);
+            end
+            dg = dg_fn(el_n, el_s);
             for tt = 1:numel(types)
                 New.("dg_" + types(tt) + "_db") = dg(:, tt);
                 for rr = 1:nrel
