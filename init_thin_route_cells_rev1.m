@@ -8,12 +8,17 @@
 %   Python twin: python/route_cells.py, python/nexrad_sites.py,
 %   python/thin_route_cells.py (same rows).
 %
-%   Settings: R = 450 km, the largest NEXRAD-to-ship separation exceeded
-%   10 percent of the time over every case in outputs/emc/
-%   stat_envelope_sweep_rev1.csv (427 km), plus about 5 percent.
+%   Settings: R = 700 km, past the farthest cell that can interfere under
+%   the limit rule emc_nexrad_limits_rev1 uses (ITM loss exceeded 90
+%   percent of the time, that is the 10 percent reliability, minus the
+%   coupling exceeded 1 percent of the time, against the largest required
+%   loss): 655 km co-channel for the solid-state radar on a sea path
+%   (outputs/emc/stat_itm_3050_rev1.csv q10, stat_mag_3050_rev1.csv), plus
+%   about 7 percent. The earlier 450 km came from the joint 10 percent
+%   statistic, which the limits don't use (red team 2026-12-19 RT-03).
 root = fileparts(mfilename("fullpath"));
 addpath(root);
-radius_km = 450; az_bin_deg = 1; ring_km = 5; lane_spacing_km = 10;
+radius_km = 700; az_bin_deg = 1; ring_km = 5; lane_spacing_km = 10;
 make_route_cells = false;   % true rebuilds the route cell CSVs (minutes)
 src = struct( ...
     "lower48", fullfile(root, "outputs", "2024_2025", "shipping_zone_2024_2025_routes.shp"), ...
