@@ -1,0 +1,2 @@
+site_id,n_thinned,n_after_a,n_coarse,n_computed,min_loss_minus_fsl_db,seconds,status,ship_in_db
+KMLB,12305,12305,5656,6095,-0.82117663457791,34.6415472916667,evaluated,-6

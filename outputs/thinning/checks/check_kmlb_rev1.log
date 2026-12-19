@@ -1,0 +1,8 @@
+ship I/N -6 dB, full: 12305 thinned, 12305 after A, NaN coarse, 12305 computed, 95 s, min L-FSL -0.82 dB
+ship I/N -6 dB, A: 12305 thinned, 12305 after A, NaN coarse, 12305 computed, 71 s, min L-FSL -0.82 dB
+ship I/N -6 dB, ACD: 12305 thinned, 12305 after A, 5656 coarse, 6095 computed, 37 s, min L-FSL -0.82 dB
+ship I/N -6 dB: A = full 1, ACD = full 1
+ship I/N 30 dB, full: 12305 thinned, 12305 after A, NaN coarse, 12305 computed, 71 s, min L-FSL -0.82 dB
+ship I/N 30 dB, A: 12305 thinned, 12305 after A, NaN coarse, 12305 computed, 72 s, min L-FSL -0.82 dB
+ship I/N 30 dB, ACD: 12305 thinned, 12305 after A, 5656 coarse, 6095 computed, 37 s, min L-FSL -0.82 dB
+ship I/N 30 dB: A = full 1, ACD = full 1
