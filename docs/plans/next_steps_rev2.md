@@ -16,6 +16,9 @@ called workstream V).
   Nick approved the thinning ("Dm3 yes to thinning. Add that as a step to
   the gis repo"). Plan: `docs/plans/route_cell_thinning_plan_rev1.md`. Not
   built.
+- Same day: a downsampling step after thinning (range-dependent bins,
+  spacing along the lane) added to that plan (Nick: "Let's figure out how
+  to downsample the shipping line after we have thinned it out").
 
 ## Status, December 9
 

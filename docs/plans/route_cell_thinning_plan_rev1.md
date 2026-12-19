@@ -36,6 +36,29 @@ them by azimuth bin and range ring; keep the cell nearest the site in each
 nonempty group. Distances and azimuths are on the WGS84 ellipsoid
 (`distance` and `azimuth` with `wgs84Ellipsoid`, Mapping Toolbox).
 
+## Step 2: downsample the thinned cells
+
+Nick, December 19, 2026: "Let's figure out how to downsample the shipping
+line after we have thinned it out." Two generic ways to cut the thinned set
+further, both options of `thin_route_cells_rev1`:
+
+- **Range-dependent bins** (`ring_rule = "proportional"`): rings 5 km wide
+  out to a set distance (50 km default), then rings a set share of the
+  distance wide (10 percent default), and azimuth bins that widen the same
+  way, since path loss changes more slowly far out.
+- **Spacing along the lane** (`lane_spacing_km`): within each azimuth bin,
+  keep one cell per set length of route, so a long lane on one bearing isn't
+  sampled cell by cell.
+
+Each option reports the cells kept per site, so a study can compare it
+with the plain thinned set. A study that has a link budget can prune
+further (for example, drop cells whose free-space loss already meets the
+need); that pruning belongs to the study, not this repo.
+
+Checks: the known-answer site gives the expected cells under each option;
+the cells kept under each option are a subset of the plain thinned set;
+MATLAB and Python agree.
+
 ## Files
 
 | File | What |
