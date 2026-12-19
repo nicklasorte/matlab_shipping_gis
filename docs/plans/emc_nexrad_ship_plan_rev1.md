@@ -87,8 +87,7 @@ N-units; coastal land paths with terrain irregularity 30 and 90 m.
 ## Later steps (not in this plan)
 
 - Several ships near one NEXRAD (aggregate).
-- Feed the distance-against-offset curves to the retuning work
-  (`2dot7_agent_retuning`).
+- Feed the distance-against-offset curves to the retuning work.
 
 ## Decisions for Nick
 

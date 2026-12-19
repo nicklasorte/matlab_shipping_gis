@@ -40,7 +40,8 @@ nonempty group. Distances and azimuths are on the WGS84 ellipsoid
 
 | File | What |
 | --- | --- |
-| `route_cells_rev1.m` | Route cell centers for a region as a table (from the route polygons rasterized onto the 0.01° grid with `rasterize_polygon_crop_rev1`, or from the saved cell list where a region's `.mat` has one) |
+| `route_cells_rev1.m` | Route cell centers for a region as a table: `cell_id`, `region`, `lat`, `lon`, `source` (AIS, port approach, fairway, racon), and ship density (distinct large ships per year). The lower-48 `.mat` was saved without grids (`save_grids = false`), so the cells come from a rerun with `save_grids = true` or from the Python cell files (`outputs/2024_2025/viz/viz_cells.npz`, `stability/lower48_routes_2024_2025.npz`); the Guam `.mat` holds its grids. Rasterizing the route polygons is not used, because it may not reproduce the counts. |
+| `outputs/<period>/route_cells_<region>_rev1.csv` | The cell list per region, committed, so another study reads small CSV files at a pinned commit without cloning the whole repo (the repo's `.git` is about 1 GB) |
 | `thin_route_cells_rev1.m` | The thinning step above |
 | `init_thin_route_cells_rev1.m` | Driver: reads a sites CSV and settings, writes the kept cells CSV and a run log with this repo's commit |
 | `python/thin_route_cells.py` | Python twin |
@@ -52,9 +53,9 @@ nonempty group. Distances and azimuths are on the WGS84 ellipsoid
 - **Counts:** `route_cells_rev1` returns the route cell totals in the README
   for each region (684,524 lower 48; 7,310 Hawaii; the Puerto Rico and USVI,
   Alaska, and Guam totals in their outputs).
-- **Nearest per group:** for made-up sites and a made-up cell grid, no
-  dropped cell in a group is nearer the site than the kept cell
-  (brute-force check over every cell).
+- **Nearest per group:** for made-up sites and a made-up cell grid, the
+  kept cell matches a separate brute-force search (a second implementation,
+  not the step itself) in every group.
 - **Coverage:** every nonempty azimuth bin and range ring has exactly one
   kept cell; the sum of `n_cells_in_bin` equals the cells within the radius.
 - **Known answer:** a site with cells on one bearing at 10, 12, and 30 km
