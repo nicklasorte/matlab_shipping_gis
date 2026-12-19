@@ -218,8 +218,9 @@ Info = vertcat(info_parts{:});
                 % monotonically away from the beams. NEXRAD above the table can sit
                 % near a raised beam (up to 19.5 deg), so that is an error.
                 if any(abs(el(:)) > 45) || any(el_n > g_hi)
-                    error("emc:limits", "Site %s: takeoff angles outside the supported range (NEXRAD above %g deg or beyond 45 deg).", ...
-                        string(site.site_id), g_hi);
+                    [~, bad] = max(max(abs(el), [], 2, "omitnan") .* (any(abs(el) > 45, 2) | el_n > g_hi));
+                    error("emc:limits", "Site %s: takeoff angles outside the supported range (NEXRAD above %g deg or beyond 45 deg): cell %d at %.1f km, NEXRAD %.2f deg, ship %.2f deg.", ...
+                        string(site.site_id), g_hi, Tn.cell_id(bad), Tn.distance_km(bad), el_n(bad), el_s(bad));
                 end
                 n_clamped = n_clamped + nnz(el_n < g_lo | el_s < g_lo | el_s > g_hi);
                 el_n = max(el_n, g_lo); el_s = min(max(el_s, g_lo), g_hi);
