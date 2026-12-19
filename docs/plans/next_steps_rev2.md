@@ -11,20 +11,17 @@ called workstream V).
 
 ## Status, December 19
 
-- Built (branch `maritime-thinning`): route cell CSVs per region, NOAA
-  NEXRAD sites, thinning with spacing along the lane (C), pruning (A),
-  coarse then refine (D), thinned cells around the 159 NOAA sites, and
-  `emc_nexrad_limits_rev1` (forbidden NEXRAD channels per site). Details
-  and check results: end of `docs/plans/route_cell_thinning_plan_rev1.md`.
-
-- New step planned: thin route cells around a site (nearest route cell per
-  1° azimuth bin and 5 km range ring), for site-by-site path loss studies.
-  Nick approved the thinning ("Dm3 yes to thinning. Add that as a step to
-  the gis repo"). Plan: `docs/plans/route_cell_thinning_plan_rev1.md`. Not
-  built.
-- Same day: a downsampling step after thinning (spacing along the lane;
-  Nick chose it, "Let's do C and D") added to that plan (Nick: "Let's figure out how
-  to downsample the shipping line after we have thinned it out").
+- Built, red-team reviewed (eight findings, all fixed) and merged to `main`:
+  route cell CSVs per region, NCEI NEXRAD sites, thinning with spacing
+  along the lane (C), pruning (A), coarse then refine (D), thinned cells
+  around the 159 sites at 700 km, and `emc_nexrad_limits_rev1` (forbidden
+  NEXRAD channels per site) with its Python twin. Details and check results:
+  "Built" in `docs/plans/route_cell_thinning_plan_rev1.md`; review:
+  `reviews/red-team/2026-12-19-thinning-code.md`.
+- Nick approved the thinning ("Dm3 yes to thinning. Add that as a step to
+  the gis repo") and the downsampling methods ("Let's do C and D"; "Yes add
+  A"; "Maybe also do C with A and D").
+- Nothing running.
 
 ## Status, December 9
 

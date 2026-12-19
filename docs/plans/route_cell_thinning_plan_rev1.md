@@ -2,8 +2,9 @@
 
 DRAFT//PRE-DECISIONAL
 
-Date: December 19, 2026. Status: built (branch `maritime-thinning`, merged
-to `main`). See "Built" at the end.
+Date: December 19, 2026. Status: built and red-team reviewed (branch
+`maritime-thinning`, merged to `main` after the review fixes). See "Built"
+at the end.
 
 ## Finding
 
@@ -61,7 +62,7 @@ MATLAB and Python agree.
 
 | File | What |
 | --- | --- |
-| `route_cells_rev1.m` | Route cell centers for a region as a table: `cell_id`, `region`, `lat`, `lon`, `source` (AIS, port approach, fairway, racon), and ship density (distinct large ships per year). The lower-48 `.mat` was saved without grids (`save_grids = false`), so the cells come from a rerun with `save_grids = true` or from the Python cell files (`outputs/2024_2025/viz/viz_cells.npz`, `stability/lower48_routes_2024_2025.npz`); the Guam `.mat` holds its grids. Rasterizing the route polygons is not used, because it may not reproduce the counts. |
+| `route_cells_rev1.m` | Route cell centers for a region as a table: `cell_id` (global), `region`, `lat`, `lon`. Built from the route polygons (cell centers inside them; the polygons follow cell edges) and, for Guam, from the saved `source_mask`. No source or density column: the zone runs don't save them per cell for every region |
 | `outputs/<period>/route_cells_<region>_rev1.csv` | The cell list per region, committed, so another study reads small CSV files at a pinned commit without cloning the whole repo (the repo's `.git` is about 1 GB) |
 | `thin_route_cells_rev1.m` | The thinning step above |
 | `init_thin_route_cells_rev1.m` | Driver: reads a sites CSV and settings, writes the kept cells CSV and a run log with this repo's commit |
@@ -102,18 +103,38 @@ MATLAB and Python agree.
 | Piece | Files | Check result |
 | --- | --- | --- |
 | Route cell CSVs | `route_cells_rev1.m`, `python/route_cells.py`; `outputs/route_cells/route_cells_<region>_rev1.csv` | MATLAB and Python identical (counts, ids, coordinates). Counts match the run logs exactly for Hawaii (7,310), Puerto Rico and USVI (42,801), Alaska (289,468) and Guam (1,697); the lower 48 has 696,936 against 696,927 in its log (684,524 plus 12,403 St. Lawrence cells), 9 cells (0.001 percent) more |
-| NEXRAD sites | `read_nexrad_sites_rev1.m`, `python/nexrad_sites.py`; `data/nexrad/` (NOAA NCEI list, December 19, 2026) | 159 NEXRAD sites in the United States and its possessions; twins identical |
-| Thinning and method C | `thin_route_cells_rev1.m` (option `lane_spacing_km`), `lane_space_route_cells_rev1.m`, `python/thin_route_cells.py`; `init_thin_route_cells_rev1.m` | Known-answer, wrap-at-360, radius, and brute-force tests pass in both languages |
+| NEXRAD sites | `read_nexrad_sites_rev1.m`, `python/nexrad_sites.py`; `data/nexrad/` (NCEI list, December 19, 2026) | 159 WSR-88D sites in the United States and its possessions (NOAA, DoD and FAA radars; TDWR excluded); twins identical |
+| Thinning and method C | `thin_route_cells_rev1.m` (option `lane_spacing_km`), `lane_space_route_cells_rev1.m`, `python/thin_route_cells.py`; `init_thin_route_cells_rev1.m` | Known-answer, wrap-at-360, radius (inclusive), and brute-force tests pass in both languages |
 | Methods A and D | `prune_route_cells_rev1.m`, `free_space_loss_db_rev1.m`, `refine_route_cells_rev1.m` (Python twins in `python/thin_route_cells.py`) | Hand-worked tests pass |
-| Thinned cells around the NOAA sites | `outputs/thinning/thinned_cells_nexrad_450km_rev1.csv` (317,555 rows), `..._lane10km_rev1.csv` (148,551 rows), `thinning_summary_nexrad_450km_rev1.csv`, `thinning_run_rev1.log` | 104 of 159 sites have route cells within 450 km; MATLAB and Python give the same rows |
-| Limits per site | `emc_nexrad_limits_rev1.m` (A, C, D, forbidden channels per time percentage), `emc_lreq_fixed_ship_rev1.m` with `python/emc_lreq_fixed_ship.py` | Required loss: MATLAB and Python agree to 6e-7 dB over 19,264 rows, and equal the committed sweep where the ship tunings coincide (112 rows). Limits: hand-worked tests pass |
+| Thinned cells around the NCEI sites | `outputs/thinning/thinned_cells_nexrad_700km_rev1.csv` (553,131 rows), `..._lane10km_rev1.csv` (265,080 rows), `thinning_summary_nexrad_700km_rev1.csv`, `thinning_run_rev1.log` | 134 of 159 sites have route cells within 700 km; MATLAB and Python give the same rows |
+| Limits per site | `emc_nexrad_limits_rev1.m` (A, C, D, forbidden channels per time percentage, site status), `python/emc_nexrad_limits.py` (the same algorithm with path loss and coupling passed in), `emc_lreq_fixed_ship_rev1.m` with `python/emc_lreq_fixed_ship.py` | Required loss: MATLAB and Python agree to 6e-7 dB over 19,264 rows, and equal the committed sweep where the ship tunings coincide (112 rows). Limits: the same hand-worked cases pass in both languages |
+| End-to-end check on one site | `check_kmlb_limits_rev1.m`; `outputs/thinning/checks/` | Melbourne, Florida (KMLB), 12,305 thinned cells, real terrain and antenna tables: A and ACD give the same limits as every cell for both ship I/N cases; ACD computes 6,095 paths, A prunes none |
 
-The thinning radius, 450 km, is the largest NEXRAD-to-ship separation
-exceeded 10 percent of the time over every case in
-`outputs/emc/stat_envelope_sweep_rev1.csv` (427 km), plus about 5 percent.
+**Radius.** 700 km, past the farthest cell that can interfere under the
+rule the limits use: ITM loss at 10 percent reliability minus the antenna
+coupling exceeded 1 percent of the time, against the largest required loss.
+On a sea path that reaches 655 km co-channel for the solid-state radar
+(`outputs/emc/stat_itm_3050_rev1.csv`, column q10, and
+`stat_mag_3050_rev1.csv`). The first run used 450 km from the joint 10
+percent statistic, which the limits don't use (red team 2026-12-19 RT-03).
 
-Method A (free-space pruning) is exact but weak: beyond the radio horizon
-the ITM loss is far above free space, so a free-space lower bound rarely
-reaches the smallest computed loss. On the first site run (Melbourne,
-Florida) it dropped none of 8,973 cells; C and D cut the computed paths to
-4,416 and gave the same limits as every cell.
+**Method A** is exact but weak: past the radio horizon the ITM loss is far
+above free space, so a free-space lower bound (with the coupling bounded by
+the two peak gains) rarely reaches the smallest computed coupling loss. At
+KMLB it pruned none of 12,305 cells; C and D did the cutting. The
+free-space check (ITM loss no more than 10 dB below free space) runs on
+every computed path, not on pruned ones.
+
+**Method D** refines an azimuth bin only when its coarse minimum is within
+the margin (3 dB) of the site's minimum, at any time percentage and for
+either ship radar type. A bin whose coarse cell is not representative could
+still hide a lower cell; the KMLB check, and the 10-site check in the study
+that uses these functions, compare D with every cell.
+
+**Takeoff angles.** The coupling tables cover -10 to 15 deg in 0.1 deg
+steps; each path's coupling is the largest at the four grid corners around
+its two angles (conservative). Coastal sites on high ground see the sea
+well below -1 deg (red team RT-02).
+
+Red team review: `reviews/red-team/2026-12-19-thinning-code.md` (eight
+findings, all fixed).
