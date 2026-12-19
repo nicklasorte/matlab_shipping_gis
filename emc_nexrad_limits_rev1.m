@@ -249,22 +249,32 @@ end
 
 function fn = make_dg_fn(pct, el_grid, types)
 % dg_t = MAG_pct - (G_nexrad_peak + G_ship_peak) at the takeoff angles, from
-% mutual_antenna_gain tables (emc_antennas_rev1). Angles are rounded to the
-% table grid; dg at a grid angle is computed once and cached.
+% mutual_antenna_gain tables (emc_antennas_rev1). Each takeoff angle lies
+% between two grid angles; dg is the largest over the four grid corners
+% around the pair (conservative), each computed once and cached.
 [P, ~] = emc_params_rev1();
 A = emc_antennas_rev1(P, P.analysis.f_mhz);
 [scans, names] = nexrad_mode_scans_rev1("all");
 Tn = gain_dist_table_rev1(A.nexrad, scans, struct("name", "WSR-88D", "mode_names", names, "el_grid_deg", el_grid, "bin_dB", 0.05));
 Ts = cell(1, numel(types));
-for t = 1:numel(types)
-    Ts{t} = gain_dist_table_rev1(A.(types(t)), A.ship_scan.(types(t)), struct("name", types(t), "el_grid_deg", el_grid, "bin_dB", 0.05));
+for k = 1:numel(types)
+    Ts{k} = gain_dist_table_rev1(A.(types(k)), A.ship_scan.(types(k)), struct("name", types(k), "el_grid_deg", el_grid, "bin_dB", 0.05));
 end
 g_nx = A.nexrad.g_max_dBi;
 cache = containers.Map("KeyType", "char", "ValueType", "any");
 step = median(diff(el_grid));
 fn = @dg;
     function out = dg(el_n, el_s)
-        en = round(el_n(:) / step) * step; es = round(el_s(:) / step) * step;
+        lo_n = floor(el_n(:) / step + 1e-9) * step; lo_s = floor(el_s(:) / step + 1e-9) * step;
+        out = -inf(numel(lo_n), numel(types));
+        for cn = 0:1
+            for cs = 0:1
+                out = max(out, dg_grid(lo_n + cn * step, lo_s + cs * step));
+            end
+        end
+    end
+    function out = dg_grid(en, es)
+        en = round(en / step) * step; es = round(es / step) * step;
         if any(en < el_grid(1) - 1e-9 | en > el_grid(end) + 1e-9 | es < el_grid(1) - 1e-9 | es > el_grid(end) + 1e-9)
             error("emc:limits", "Takeoff angles outside the table grid (%g to %g deg).", el_grid(1), el_grid(end));
         end
@@ -275,12 +285,12 @@ fn = @dg;
         if any(need)
             qi = find(need);
             [~, first] = ismember(uk(qi), key);
-            for t = 1:numel(types)
-                R = mag_pair_cdf_rev1(Tn, Ts{t}, en(first), es(first), struct("pct", pct));
+            for k2 = 1:numel(types)
+                R = mag_pair_cdf_rev1(Tn, Ts{k2}, en(first), es(first), struct("pct", pct));
                 v = R.pct{:, 3} - g_nx;      % first percentile column; the ship table is relative to its peak
                 for q = 1:numel(qi)
-                    if t == 1, cache(char(uk(qi(q)))) = zeros(1, numel(types)); end
-                    x = cache(char(uk(qi(q)))); x(t) = v(q); cache(char(uk(qi(q)))) = x;
+                    if k2 == 1, cache(char(uk(qi(q)))) = zeros(1, numel(types)); end
+                    x = cache(char(uk(qi(q)))); x(k2) = v(q); cache(char(uk(qi(q)))) = x;
                 end
             end
         end
