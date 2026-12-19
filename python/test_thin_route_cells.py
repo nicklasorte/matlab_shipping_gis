@@ -6,8 +6,8 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(__file__))
-from thin_route_cells import (GEOD, free_space_loss_db, prune_route_cells,  # noqa: E402
-                              refine_route_cells, thin_route_cells)
+from thin_route_cells import (GEOD, free_space_loss_db, lane_space_route_cells,  # noqa: E402
+                              prune_route_cells, refine_route_cells, thin_route_cells)
 
 SITE = pd.DataFrame({"site_id": ["s1"], "lat": [30.0], "lon": [-80.0]})
 
@@ -53,3 +53,11 @@ def test_refine():
     r, bins = refine_route_cells(full, full.iloc[[0, 2, 4]], lambda t: t.cell_id.map(truth), 3)
     assert sorted(r.cell_id) == [1, 2, 3, 4, 5] and r.metric.min() == 140
     assert sorted(bins.az_bin) == [0, 1]
+
+
+def test_lane_space_subset():
+    # 11, 13, 31 km in one bin, 15 km spacing: keep 11 (n=2) and 31 (n=1).
+    c = bearing_cells(0.5, [11, 13, 31])
+    k = c.assign(site_id="s", distance_km=[11.0, 13.0, 31.0], az_bin=0, n_cells=1.0)
+    k2 = lane_space_route_cells(k, 15)
+    assert list(k2.cell_id) == [1, 3] and list(k2.n_cells) == [2.0, 1.0]

@@ -2,8 +2,8 @@
 
 DRAFT//PRE-DECISIONAL
 
-Date: December 19, 2026. Status: plan, not built. Repo state: `main` at
-`23b4b7b`.
+Date: December 19, 2026. Status: built (branch `maritime-thinning`, merged
+to `main`). See "Built" at the end.
 
 ## Finding
 
@@ -96,3 +96,24 @@ MATLAB and Python agree.
   cells of a sample of groups before relying on the thinned set.
 - Ship density is carried as `n_cells_in_bin` only; aggregate studies that
   need traffic weights read them from the day caches.
+
+## Built
+
+| Piece | Files | Check result |
+| --- | --- | --- |
+| Route cell CSVs | `route_cells_rev1.m`, `python/route_cells.py`; `outputs/route_cells/route_cells_<region>_rev1.csv` | MATLAB and Python identical (counts, ids, coordinates). Counts match the run logs exactly for Hawaii (7,310), Puerto Rico and USVI (42,801), Alaska (289,468) and Guam (1,697); the lower 48 has 696,936 against 696,927 in its log (684,524 plus 12,403 St. Lawrence cells), 9 cells (0.001 percent) more |
+| NEXRAD sites | `read_nexrad_sites_rev1.m`, `python/nexrad_sites.py`; `data/nexrad/` (NOAA NCEI list, December 19, 2026) | 159 NEXRAD sites in the United States and its possessions; twins identical |
+| Thinning and method C | `thin_route_cells_rev1.m` (option `lane_spacing_km`), `lane_space_route_cells_rev1.m`, `python/thin_route_cells.py`; `init_thin_route_cells_rev1.m` | Known-answer, wrap-at-360, radius, and brute-force tests pass in both languages |
+| Methods A and D | `prune_route_cells_rev1.m`, `free_space_loss_db_rev1.m`, `refine_route_cells_rev1.m` (Python twins in `python/thin_route_cells.py`) | Hand-worked tests pass |
+| Thinned cells around the NOAA sites | `outputs/thinning/thinned_cells_nexrad_450km_rev1.csv` (317,555 rows), `..._lane10km_rev1.csv` (148,551 rows), `thinning_summary_nexrad_450km_rev1.csv`, `thinning_run_rev1.log` | 104 of 159 sites have route cells within 450 km; MATLAB and Python give the same rows |
+| Limits per site | `emc_nexrad_limits_rev1.m` (A, C, D, forbidden channels per time percentage), `emc_lreq_fixed_ship_rev1.m` with `python/emc_lreq_fixed_ship.py` | Required loss: MATLAB and Python agree to 6e-7 dB over 19,264 rows, and equal the committed sweep where the ship tunings coincide (112 rows). Limits: hand-worked tests pass |
+
+The thinning radius, 450 km, is the largest NEXRAD-to-ship separation
+exceeded 10 percent of the time over every case in
+`outputs/emc/stat_envelope_sweep_rev1.csv` (427 km), plus about 5 percent.
+
+Method A (free-space pruning) is exact but weak: beyond the radio horizon
+the ITM loss is far above free space, so a free-space lower bound rarely
+reaches the smallest computed loss. On the first site run (Melbourne,
+Florida) it dropped none of 8,973 cells; C and D cut the computed paths to
+4,416 and gave the same limits as every cell.

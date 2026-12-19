@@ -84,6 +84,29 @@ def _lane_spacing(kept, clat, clon, spacing_km):
     return kept
 
 
+def lane_space_route_cells(k, spacing_km):
+    """Method C on thinned cells (twin of lane_space_route_cells_rev1.m)."""
+    if spacing_km <= 0 or len(k) == 0:
+        return k.copy()
+    k = k.reset_index(drop=True)
+    keep = np.zeros(len(k), bool)
+    n_new = k["n_cells"].to_numpy(float).copy()
+    for _, rows in k.groupby([k["site_id"].astype(str), "az_bin"]).groups.items():
+        rows = np.array(sorted(rows, key=lambda i: k.at[i, "distance_km"]))
+        last = rows[0]
+        keep[last] = True
+        for q in rows[1:]:
+            _, _, dd = GEOD.inv(k.at[last, "lon"], k.at[last, "lat"], k.at[q, "lon"], k.at[q, "lat"])
+            if dd / 1000.0 >= spacing_km:
+                keep[q] = True
+                last = q
+            else:
+                n_new[last] += n_new[q]
+    out = k.copy()
+    out["n_cells"] = n_new
+    return out.loc[keep].reset_index(drop=True)
+
+
 def free_space_loss_db(d_km, f_mhz):
     return 32.4478 + 20.0 * np.log10(d_km) + 20.0 * np.log10(f_mhz)
 

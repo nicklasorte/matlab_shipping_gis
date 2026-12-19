@@ -11,6 +11,12 @@ called workstream V).
 
 ## Status, December 19
 
+- Built (branch `maritime-thinning`): route cell CSVs per region, NOAA
+  NEXRAD sites, thinning with spacing along the lane (C), pruning (A),
+  coarse then refine (D), thinned cells around the 159 NOAA sites, and
+  `emc_nexrad_limits_rev1` (forbidden NEXRAD channels per site). Details
+  and check results: end of `docs/plans/route_cell_thinning_plan_rev1.md`.
+
 - New step planned: thin route cells around a site (nearest route cell per
   1° azimuth bin and 5 km range ring), for site-by-site path loss studies.
   Nick approved the thinning ("Dm3 yes to thinning. Add that as a step to
