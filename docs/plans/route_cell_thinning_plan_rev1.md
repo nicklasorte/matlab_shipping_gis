@@ -1,0 +1,76 @@
+# Plan: thin route cells around a site
+
+DRAFT//PRE-DECISIONAL
+
+Date: December 19, 2026. Status: plan, not built. Repo state: `main` at
+`23b4b7b`.
+
+## Finding
+
+A site-by-site interference study, such as a weather radar against
+shipborne S-band radars, needs a path loss calculation from the site to the
+ship positions near it. The lower 48 alone has 684,524 route cells, so a
+terrain path to every cell within a few hundred kilometers of every site is
+too slow. This step keeps a small, representative set of route cells around
+each site: the nearest route cell in each azimuth bin and each range ring.
+Nick approved the thinning on December 19, 2026 ("Dm3 yes to thinning. Add
+that as a step to the gis repo").
+
+## What the step does
+
+Input:
+
+- A table of sites: `site_id`, `lat`, `lon` (any source; this repo's tests
+  use made-up sites).
+- The route cells of one or more regions (0.01° grid cell centers), from
+  this repo's outputs.
+- Settings: screen radius in km (one value, or one per site), azimuth bin
+  width (1° default), range ring width (5 km default).
+
+Output, one row per kept cell and site: `site_id`, `cell_id`, `region`,
+`lat`, `lon`, `distance_km`, `azimuth_deg`, `az_bin`, `ring`, and
+`n_cells_in_bin` (route cells the kept cell stands for).
+
+Rule: for each site, take the route cells within the screen radius; group
+them by azimuth bin and range ring; keep the cell nearest the site in each
+nonempty group. Distances and azimuths are on the WGS84 ellipsoid
+(`distance` and `azimuth` with `wgs84Ellipsoid`, Mapping Toolbox).
+
+## Files
+
+| File | What |
+| --- | --- |
+| `route_cells_rev1.m` | Route cell centers for a region as a table (from the route polygons rasterized onto the 0.01° grid with `rasterize_polygon_crop_rev1`, or from the saved cell list where a region's `.mat` has one) |
+| `thin_route_cells_rev1.m` | The thinning step above |
+| `init_thin_route_cells_rev1.m` | Driver: reads a sites CSV and settings, writes the kept cells CSV and a run log with this repo's commit |
+| `python/thin_route_cells.py` | Python twin |
+| `test_thin_route_cells_rev1.m`, `python/test_thin_route_cells.py` | Tests below |
+| `plot_thinned_cells_rev1.m` | Map of one site, all cells and kept cells (`geoscatter`, `geobasemap`) |
+
+## Checks
+
+- **Counts:** `route_cells_rev1` returns the route cell totals in the README
+  for each region (684,524 lower 48; 7,310 Hawaii; the Puerto Rico and USVI,
+  Alaska, and Guam totals in their outputs).
+- **Nearest per group:** for made-up sites and a made-up cell grid, no
+  dropped cell in a group is nearer the site than the kept cell
+  (brute-force check over every cell).
+- **Coverage:** every nonempty azimuth bin and range ring has exactly one
+  kept cell; the sum of `n_cells_in_bin` equals the cells within the radius.
+- **Known answer:** a site with cells on one bearing at 10, 12, and 30 km
+  and a 5 km ring keeps the 10 km and 30 km cells and drops the 12 km cell.
+- **Edges:** a site with no cells within the radius returns an empty table,
+  not an error; a bin that straddles 0° and 360° is one bin; sites near
+  180° longitude (Alaska, Guam) give correct azimuths.
+- **Twins:** MATLAB and Python keep the same cells for the same inputs, and
+  distances agree within 1 m.
+- `checkcode` clean; tests pass.
+
+## Limits
+
+- The rule keeps the nearest cell in each group. Terrain can make a farther
+  cell in the same group worse (a near cell behind a headland, a far cell in
+  open water). The user of this step checks that case with path loss on all
+  cells of a sample of groups before relying on the thinned set.
+- Ship density is carried as `n_cells_in_bin` only; aggregate studies that
+  need traffic weights read them from the day caches.

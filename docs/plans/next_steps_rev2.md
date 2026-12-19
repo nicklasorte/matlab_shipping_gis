@@ -9,6 +9,14 @@ except where noted) and works alongside
 `docs/plans/technical_review_plan_2026_11_14.md` (Nick's review plan, here
 called workstream V).
 
+## Status, December 19
+
+- New step planned: thin route cells around a site (nearest route cell per
+  1° azimuth bin and 5 km range ring), for site-by-site path loss studies.
+  Nick approved the thinning ("Dm3 yes to thinning. Add that as a step to
+  the gis repo"). Plan: `docs/plans/route_cell_thinning_plan_rev1.md`. Not
+  built.
+
 ## Status, December 9
 
 - Figure 1 high-definition copy: `python3 python/fig01_routes_lower48.py
