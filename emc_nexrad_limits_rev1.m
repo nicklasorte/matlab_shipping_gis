@@ -59,11 +59,12 @@ function [Lim, Paths, Info] = emc_nexrad_limits_rev1(sites, K, opts)
 %   Takeoff angles outside el_grid_deg are clamped to the table edge (the
 %   coupling there is never below the true coupling) and counted in
 %   Info.n_clamped, except a NEXRAD takeoff angle above the table, which
-%   errors, as does any angle beyond 45 deg.
+%   errors (a NEXRAD at State College, PA had a ship-end angle of 62 deg on
+%   a 342 km path; both antennas are far below their beams there).
 %
 %   Errors: emc:limits (a path whose ITM loss is more than var_margin_db
 %   below free space, so pruning could drop a binding cell; a NEXRAD
-%   takeoff angle above el_grid_deg; any angle beyond 45 deg).
+%   takeoff angle above el_grid_deg).
 %   Built-ins: itm_pathloss_rev1 (matlab_itm) for the path loss;
 %   gain_dist_table_rev1 and mag_pair_cdf_rev1 (mutual_antenna_gain) for
 %   the coupling; unique, groupsummary.
@@ -217,9 +218,9 @@ Info = vertcat(info_parts{:});
                 % Ship (tilt 0, azimuth scan) and NEXRAD below the table: gain falls
                 % monotonically away from the beams. NEXRAD above the table can sit
                 % near a raised beam (up to 19.5 deg), so that is an error.
-                if any(abs(el(:)) > 45) || any(el_n > g_hi)
-                    [~, bad] = max(max(abs(el), [], 2, "omitnan") .* (any(abs(el) > 45, 2) | el_n > g_hi));
-                    error("emc:limits", "Site %s: takeoff angles outside the supported range (NEXRAD above %g deg or beyond 45 deg): cell %d at %.1f km, NEXRAD %.2f deg, ship %.2f deg.", ...
+                if any(el_n > g_hi)
+                    [~, bad] = max(el_n);
+                    error("emc:limits", "Site %s: NEXRAD takeoff angle above the table (%g deg): cell %d at %.1f km, NEXRAD %.2f deg, ship %.2f deg.", ...
                         string(site.site_id), g_hi, Tn.cell_id(bad), Tn.distance_km(bad), el_n(bad), el_s(bad));
                 end
                 n_clamped = n_clamped + nnz(el_n < g_lo | el_s < g_lo | el_s > g_hi);

@@ -173,13 +173,13 @@ end
 function testTakeoffAnglesOutsideTableAreClampedAndCounted(tc)
 % Real antenna tables on a coarse 1 deg grid (-10:1:15). Two cells: cell 1
 % has NEXRAD angle -12 (below the table) and ship angle 5; cell 2 has NEXRAD
-% angle -3 and ship angle 20 (above the table). Both are clamped, so
+% angle -3 and ship angle 61.65 (above the table, as seen at one NEXRAD). Both are clamped, so
 % n_clamped = 2 and the run finishes. By hand: cell 1 clamps once, cell 2
 % clamps once.
 [S, K, Lq] = laydown();
 K = K(1:2, :);
 grid = (-10:1:15)';
-pl = @(~, T) deal(repmat(free_space_loss_db_rev1(T.distance_km, 3050) + 50, 1, 3), [-12 5; -3 20]);
+pl = @(~, T) deal(repmat(free_space_loss_db_rev1(T.distance_km, 3050) + 50, 1, 3), [-12 5; -3 61.65]);
 [~, ~, I] = emc_nexrad_limits_rev1(S, K, f_nexrad_mhz=(3040:3060)', lreq=Lq, method="full", ...
     pathloss_fn=pl, el_grid_deg=grid);
 tc.verifyEqual(I.n_clamped, 2);
