@@ -36,18 +36,23 @@ function [Lim, Paths, Info] = emc_nexrad_limits_rev1(sites, K, opts)
 %
 %   Lim: one row per site, time percentage and forbidden range:
 %     site_id, reliability_pct, forbid_lo_mhz, forbid_hi_mhz, m_min_db,
-%     binding_system, binding_cell_id, binding_distance_km. A site with no
-%     interference at any channel gets no row.
+%     binding_system, binding_cell_id, binding_distance_km. The binding
+%     cell and system are per site and time percentage (the cell with the
+%     smallest margin to the worst channel), repeated on each range. A site
+%     with no interference at any channel gets no row; Info.status tells a
+%     site that was evaluated from one with no route cells in the radius.
 %   Paths: every computed path (site_id, cell_id, distance_km, az_bin,
 %     loss_db_<pct>, el_nexrad_deg, el_ship_deg, dg_<type>_db).
-%   Info: one row per site: cell counts at each stage, smallest
-%     L - FSL seen (dB), and run time.
+%   Info: one row per site: cell counts at each stage, smallest L - FSL
+%     over the computed paths and every time percentage (dB), run time, and
+%     status ("evaluated" or "no route cells within the radius").
 %
 %   Name-value options: f_nexrad_mhz (2800:3100), f_ship_mhz (3050),
 %   reliability_pct ([50 20 10]), mag_pct (99), nexrad_height_m (30),
 %   ship_height_m (30), itm_f_mhz (3050), terrain_dir (""), method,
 %   probe_n (20), var_margin_db (10), lane_spacing_km (10),
-%   refine_margin_db (3), el_grid_deg (-1:0.05:5), pathloss_fn and dg_fn
+%   refine_margin_db (3), el_grid_deg (-10:0.1:15, uniform; red team RT-02:
+%   coastal sites on high ground see the sea well below -1 deg), pathloss_fn and dg_fn
 %   (function handles that replace ITM and the antenna tables, for
 %   tests), lreq (a precomputed emc_lreq_fixed_ship_rev1 table).
 %
@@ -73,7 +78,7 @@ arguments
     opts.var_margin_db (1, 1) double {mustBeNonnegative} = 10
     opts.lane_spacing_km (1, 1) double {mustBeNonnegative} = 10
     opts.refine_margin_db (1, 1) double {mustBeNonnegative} = 3
-    opts.el_grid_deg (:, 1) double = (-1:0.05:5)'
+    opts.el_grid_deg (:, 1) double = (-10:0.1:15)'
     opts.pathloss_fn = []
     opts.dg_fn = []
     opts.lreq table = table()
@@ -130,10 +135,15 @@ for s = 1:height(sites)
                 probe = Ks(o(1:min(opts.probe_n, height(Ks))), :);
                 compute(probe);
                 lb = free_space_loss_db_rev1(Ks.distance_km, opts.itm_f_mhz) - opts.var_margin_db;
+                % Keep a cell that could set the limit at any time percentage
+                % for any type (red team 2026-12-19 RT-01: the threshold is
+                % per percentage, not the last one only).
                 keep = false(height(Ks), 1);
                 for t = 1:numel(types)
-                    thr = min(store.(mcol(types(t), nrel)));
-                    keep = keep | (lb - dg_max(t) < thr);
+                    for r = 1:nrel
+                        thr = min(store.(mcol(types(t), r)));
+                        keep = keep | (lb - dg_max(t) < thr);
+                    end
                 end
                 KA = Ks(keep | ismember(Ks.cell_id, probe.cell_id), :);
                 n_after_a = height(KA);
@@ -153,10 +163,14 @@ for s = 1:height(sites)
     end
     min_l_fsl = NaN;
     if height(store) > 0
-        min_l_fsl = min(store.(rel_names(end)) - free_space_loss_db_rev1(store.distance_km, opts.itm_f_mhz));
+        min_l_fsl = min(store{:, rel_names} - free_space_loss_db_rev1(store.distance_km, opts.itm_f_mhz), [], "all");
     end
-    info_parts{s} = table(string(site.site_id), height(Ks), n_after_a, n_coarse, height(store), min_l_fsl, toc(t0), ...
-        VariableNames=["site_id", "n_thinned", "n_after_a", "n_coarse", "n_computed", "min_loss_minus_fsl_db", "seconds"]);
+    status = "no route cells within the radius";
+    if height(store) > 0
+        status = "evaluated";
+    end
+    info_parts{s} = table(string(site.site_id), height(Ks), n_after_a, n_coarse, height(store), min_l_fsl, toc(t0), status, ...
+        VariableNames=["site_id", "n_thinned", "n_after_a", "n_coarse", "n_computed", "min_loss_minus_fsl_db", "seconds", "status"]);
 end
 Lim = vertcat(lim_parts{:});
 if isempty(Lim)
@@ -202,10 +216,13 @@ Info = vertcat(info_parts{:});
     end
 
     function m = d_metric(R)
-        % smallest margin to the worst channel over types, strictest time percentage
+        % smallest margin to the worst channel over types and time
+        % percentages (red team RT-01: not the last percentage only)
         m = inf(height(R), 1);
         for tt = 1:numel(types)
-            m = min(m, R.(mcol(types(tt), nrel)) - xmax(tt));
+            for rr = 1:nrel
+                m = min(m, R.(mcol(types(tt), rr)) - xmax(tt));
+            end
         end
     end
 

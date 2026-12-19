@@ -156,3 +156,15 @@ tc.verifyEqual(T.site_id, P.site_id);
 tc.verifyEqual(T.lat, P.lat, AbsTol=1e-9);
 tc.verifyEqual(T.lon, P.lon, AbsTol=1e-9);
 end
+
+function testRadiusInclusive(tc)
+% A cell exactly at the radius is inside (distance <= radius): set the
+% radius to the cell's own WGS84 distance.
+E = tc.TestData.E;
+[la, lo] = reckon(30, -80, 37.3, 45, E);
+d0 = distance(30, -80, la, lo, E);
+C = table(int64(1), "t", la, lo, VariableNames=["cell_id", "region", "lat", "lon"]);
+S = table("s1", 30, -80, VariableNames=["site_id", "lat", "lon"]);
+K = thin_route_cells_rev1(S, C, radius_km=d0);
+tc.verifyEqual(height(K), 1);
+end
