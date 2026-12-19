@@ -186,13 +186,13 @@ Info = vertcat(info_parts{:});
             end
             New = Tn(:, intersect(["site_id", "cell_id", "lat", "lon", "distance_km", "az_bin", "n_cells"], ...
                 string(Tn.Properties.VariableNames), "stable"));
-            for r = 1:nrel, New.(rel_names(r)) = Lp(:, r); end
+            for rr = 1:nrel, New.(rel_names(rr)) = Lp(:, rr); end
             New.el_nexrad_deg = el(:, 1); New.el_ship_deg = el(:, 2);
             dg = dg_fn(el(:, 1), el(:, 2));
-            for t = 1:numel(types)
-                New.("dg_" + types(t) + "_db") = dg(:, t);
-                for r = 1:nrel
-                    New.(mcol(types(t), r)) = Lp(:, r) - dg(:, t);
+            for tt = 1:numel(types)
+                New.("dg_" + types(tt) + "_db") = dg(:, tt);
+                for rr = 1:nrel
+                    New.(mcol(types(tt), rr)) = Lp(:, rr) - dg(:, tt);
                 end
             end
             store = [store; New];
@@ -204,21 +204,21 @@ Info = vertcat(info_parts{:});
     function m = d_metric(R)
         % smallest margin to the worst channel over types, strictest time percentage
         m = inf(height(R), 1);
-        for t = 1:numel(types)
-            m = min(m, R.(mcol(types(t), nrel)) - xmax(t));
+        for tt = 1:numel(types)
+            m = min(m, R.(mcol(types(tt), nrel)) - xmax(tt));
         end
     end
 
     function T = limits_of(site, St)
         T = table();
-        for r = 1:nrel
+        for rr = 1:nrel
             bad = false(numel(opts.f_nexrad_mhz), 1);
             best = inf; bsys = ""; bcell = NaN; bdist = NaN;
-            for t = 1:numel(types)
-                [mm, i] = min(St.(mcol(types(t), r)));
-                bad = bad | X(:, t) > mm;
-                if mm - xmax(t) < best
-                    best = mm - xmax(t); bsys = types(t); bcell = St.cell_id(i); bdist = St.distance_km(i);
+            for tt = 1:numel(types)
+                [mm, ii] = min(St.(mcol(types(tt), rr)));
+                bad = bad | X(:, tt) > mm;
+                if mm - xmax(tt) < best
+                    best = mm - xmax(tt); bsys = types(tt); bcell = St.cell_id(ii); bdist = St.distance_km(ii);
                     mmin = mm;
                 end
             end
@@ -227,7 +227,7 @@ Info = vertcat(info_parts{:});
             br = [true; diff(f) > 1 + 1e-9];      % contiguous runs of 1 MHz channels
             lo = f(br); hi = f([br(2:end); true]);
             n = numel(lo);
-            T = [T; table(repmat(string(site.site_id), n, 1), repmat(opts.reliability_pct(r), n, 1), lo, hi, ...
+            T = [T; table(repmat(string(site.site_id), n, 1), repmat(opts.reliability_pct(rr), n, 1), lo, hi, ...
                 repmat(mmin, n, 1), repmat(bsys, n, 1), repmat(bcell, n, 1), repmat(bdist, n, 1), ...
                 VariableNames=["site_id", "reliability_pct", "forbid_lo_mhz", "forbid_hi_mhz", "m_min_db", ...
                 "binding_system", "binding_cell_id", "binding_distance_km"])]; %#ok<AGROW>

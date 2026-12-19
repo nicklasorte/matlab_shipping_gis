@@ -44,20 +44,17 @@ for meth = ["full", "A", "AD", "ACD"]
     r10 = Lim(Lim.reliability_pct == 10, :);
     tc.verifyEqual([r10.forbid_lo_mhz r10.forbid_hi_mhz], [3049 3051], meth);
     tc.verifyEqual(r10.m_min_db, 226.1132, AbsTol=1e-3);
-    tc.verifyEqual(r10.binding_cell_id, 1);
+    tc.verifyEqual(r10.binding_cell_id, int64(1));
     tc.verifyGreaterThanOrEqual(height(P), 1);
     tc.verifyEqual(I.n_thinned, 3);
 end
 end
 
 function testPruningDropsFarCells(tc)
-% Probe 1 cell (50 km, m = 226.1132). Lower bounds FSL - 10: 100 km 132.13,
-% 200 km 138.15, both below 226.11, so nothing is pruned with these
-% numbers; with path loss = FSL + 150 dB and a 1 dB margin, m(50 km) =
-% 136.11 + 150 + 40 = 326.11 and the bounds stay below it too. Use a far
-% cell instead: lower bound must reach the threshold. With dg = 0 and
-% loss = FSL exactly (var margin 0): m(50) = 136.1132; 100 km bound
-% 142.1338 >= 136.1132 -> pruned; 200 km bound 148.1544 -> pruned.
+% Loss = free space exactly, dg = 0, var margin 0, probe 1 cell (50 km):
+% m(50 km) = 136.1132 dB is the threshold. Lower bounds FSL - 0: 100 km
+% 142.1338 and 200 km 148.1544, both at or above 136.1132, so both are
+% pruned and only the probe is computed.
 [S, K, Lq] = laydown();
 Lq.l_req_db = Lq.l_req_db - 100;     % x(f) = 130 - 2|df|: 50 km m = 136.11, no hole
 [~, P, I] = emc_nexrad_limits_rev1(S, K, f_nexrad_mhz=(3040:3060)', lreq=Lq, method="A", ...
