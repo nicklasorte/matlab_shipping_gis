@@ -334,3 +334,8 @@ phase:
 ## December 19, 2026: takeoff-angle clamp
 
 `emc_nexrad_limits_rev1` clamps takeoff angles below the antenna table (NEXRAD side and ship side) and above it (ship side) to the table edge. The coupling there is never below the true coupling. It counts them in `Info.n_clamped`. A NEXRAD angle above the table, or any angle beyond 45 deg, still stops with `emc:limits`. The first full run on the real NEXRAD records stopped on an angle below -10 deg.
+
+
+## December 19, 2026: limits from saved paths
+
+`emc_limits_from_paths_rev1` (Python twin `python/emc_limits_from_paths.py`) recomputes the NEXRAD limits for another ship I/N from the paths an `emc_nexrad_limits_rev1` run saved, with no ITM. It is exact for an I/N change because the run computes the same cells whatever the I/N. Tests: `test_limits_from_paths_rev1.m` (4, run before the code to show they failed) and `python/test_emc_limits_from_paths.py` (2). On the rev42 GMF records (private data, not in this repo), it reproduces the −6 and +30 dB limits row for row, with the same binding values.
