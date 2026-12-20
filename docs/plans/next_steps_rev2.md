@@ -339,3 +339,8 @@ phase:
 ## December 19, 2026: limits from saved paths
 
 `emc_limits_from_paths_rev1` (Python twin `python/emc_limits_from_paths.py`) recomputes the NEXRAD limits for another ship I/N from the paths an `emc_nexrad_limits_rev1` run saved, with no ITM. It is exact for an I/N change because the run computes the same cells whatever the I/N. Tests: `test_limits_from_paths_rev1.m` (4, run before the code to show they failed) and `python/test_emc_limits_from_paths.py` (2). On the rev42 GMF records (private data, not in this repo), it reproduces the −6 and +30 dB limits row for row, with the same binding values.
+
+
+## December 19, 2026: ship I/N at a NEXRAD frequency
+
+`emc_in_at_frequency_rev1` (Python twin `python/emc_in_at_frequency.py`) back-calculates the I/N at the worst-placed ship radar for a NEXRAD on any frequency, from the saved paths: I/N = criterion + required loss at the criterion - minimum path metric. Peak NEXRAD power, worst ship mode, single entry, coupling at the run's percentile. I/N above a criterion is exactly where `emc_limits_from_paths_rev1` forbids the channel (tested). Tests: `test_in_at_frequency_rev1.m` (4, run before the code) and `python/test_emc_in_at_frequency.py` (2).
