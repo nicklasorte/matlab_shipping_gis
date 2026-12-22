@@ -55,9 +55,10 @@ def test_combined_keeps_separate_holes():
     assert rows(L, "combined") == [(3049, 3051), (3056, 3058)]
 
 
-def test_fm_rolloff_by_hand():
+def test_fm_pulse_rise_time_by_hand():
+    # 1e-2 with no rise time; times (1/(pi*15*0.041))^2 = 0.267887 with 0.041 us
     assert np.isclose(emission(np.array([15.0]), 5, 0, 3.0)[0], 1e-2)
-    assert np.isclose(emission(np.array([15.0]), 5, 0, 3.0, 40)[0], 1e-4)
+    assert np.isclose(emission(np.array([15.0]), 5, 0.041, 3.0)[0], 2.67887e-3, rtol=1e-5)
 
 
 def test_lreq_rev2_reverse_gain():

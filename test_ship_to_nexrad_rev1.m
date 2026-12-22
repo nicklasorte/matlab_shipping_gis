@@ -96,20 +96,33 @@ S = table("s1", 30, -80, VariableNames=["site_id", "lat", "lon"]);
 [~, ~, Lq] = laydown();
 Lb = Lq; k = Lb.system == "solid_state"; Lb.l_req_db(k) = Lb.l_req_db(k) + 50;
 pf = @(s, T) deal(repmat(free_space_loss_db_rev1(T.distance_km, 3050) + 30, 1, 3), [double(T.az_bin == 90) zeros(height(T), 1)]);
-dg = @(a, b) [-40 + 5*a(:), -45*ones(numel(a), 1) - 3*(a(:) == 0)*0 + 5*(a(:) == 0)];
+dg = @(a, b) [-40 + 5*a(:), -45 + 5*(a(:) == 0)];
 common = {"f_nexrad_mhz", (3040:3060)', "pathloss_fn", pf, "dg_fn", dg, "probe_n", 2, "lane_spacing_km", 30, "refine_margin_db", 1};
 [~, Pa] = emc_nexrad_limits_rev2(S, K, common{:}, lreq=Lq, directions=["NEXRAD to ship", "ship to NEXRAD"]);
 [~, Pb] = emc_nexrad_limits_rev2(S, K, common{:}, lreq=Lb, directions=["NEXRAD to ship", "ship to NEXRAD"]);
 tc.verifyEqual(sort(Pa.cell_id), sort(Pb.cell_id));
 end
 
-function testFmRolloffByHand(tc)
-% FM pulse: at 10 times half the chirp the skirt is one decade down: 20 dB
-% at 20 dB per decade (default, as rev1), 40 dB at 40 dB per decade.
-c = 3; f = 10 * c / 2;
-tc.verifyEqual(emc_emission_rev1(f, 5, 0, c), 1e-2, RelTol=1e-12);
-tc.verifyEqual(emc_emission_rev1(f, 5, 0, c, 40), 1e-4, RelTol=1e-12);
-tc.verifyEqual(emc_emission_rev1([0 1 1.5], 5, 0, c, 40), [1 1 1], AbsTol=1e-12);
+function testFmPulseRiseTimeByHand(tc)
+% FM pulse, chirp 3 MHz, at 15 MHz (10 times half the chirp): 1e-2 with no
+% rise time (rev1). With a 0.041 us rise, the edges add (1/(pi*15*0.041))^2
+% = (1/1.93208)^2 = 0.267887: 2.67887e-3. Flat inside the chirp and below
+% the corner 1/(pi*0.041) = 7.76 MHz.
+c = 3;
+tc.verifyEqual(emc_emission_rev1(15, 5, 0, c), 1e-2, RelTol=1e-12);
+tc.verifyEqual(emc_emission_rev1(15, 5, 0.041, c), 2.67887e-3, RelTol=1e-5);
+tc.verifyEqual(emc_emission_rev1([0 1 1.5], 5, 0.041, c), [1 1 1], AbsTol=1e-12);
+end
+
+function testSolidStateRiseTime(tc)
+% A rise time for the solid-state radar lowers only its ship to NEXRAD
+% rows off tune, and by the same rule for its FM and unmodulated pulses.
+[P, modes] = emc_params_rev1(); Q = P; Q.ship.solid_state_rise_us = 0.041;
+A = emc_lreq_fixed_ship_rev2([2800; 3050], 3050, params={P, modes});
+B = emc_lreq_fixed_ship_rev2([2800; 3050], 3050, params={Q, modes});
+hit = A.direction == "ship to NEXRAD" & A.system == "solid_state" & A.f_nexrad_mhz == 2800;
+tc.verifyLessThan(B.l_req_db(hit), A.l_req_db(hit) - 20);
+tc.verifyEqual(B.l_req_db(~hit), A.l_req_db(~hit), AbsTol=1e-9);
 end
 
 function testLreqRev2ReverseGain(tc)

@@ -11,6 +11,8 @@ lreq: rows (f_nexrad_mhz, direction, system, l_req_db) as dicts or a DataFrame.
 import numpy as np
 import pandas as pd
 
+from emc_forbidden_ranges import forbidden_ranges, lreq_by_direction
+
 TYPES = ("magnetron", "solid_state")
 
 
@@ -55,3 +57,12 @@ def limits_from_paths(paths, lreq, f_nexrad_mhz, reliability_pct):
             for a, b in zip(lo, hi):
                 rows.append((sid, reliability_pct[rr - 1], a, b, mmin, bsys, bcell, bdist))
     return rows
+
+
+def limits_from_paths_rev2(paths, lreq, f_nexrad_mhz, reliability_pct, directions=("NEXRAD to ship",)):
+    """Twin of emc_limits_from_paths_rev2.m: per direction and combined, as a DataFrame."""
+    X = lreq_by_direction(lreq, TYPES, directions, f_nexrad_mhz)
+    rows = []
+    for sid, St in paths.groupby("site_id", sort=False):
+        rows += forbidden_ranges(sid, St, X, TYPES, directions, f_nexrad_mhz, reliability_pct)
+    return pd.DataFrame(rows)

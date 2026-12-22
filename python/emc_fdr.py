@@ -22,13 +22,11 @@ SPAN, STEP = 400.0, 0.005
 
 def emission(f, tau, rise, chirp=0.0):
     af = np.abs(f)
-    if chirp > 0:
-        p = np.ones_like(af)
-        out = af > chirp / 2
-        p[out] = (chirp / 2 / af[out]) ** 2
-        return p
     with np.errstate(divide="ignore"):
-        p = np.minimum(1, (1 / (np.pi * af * tau)) ** 2)
+        if chirp > 0:
+            p = np.minimum(1, (chirp / 2 / af) ** 2)
+        else:
+            p = np.minimum(1, (1 / (np.pi * af * tau)) ** 2)
         if rise > 0:
             p = p * np.minimum(1, (1 / (np.pi * af * rise)) ** 2)
     p[af == 0] = 1

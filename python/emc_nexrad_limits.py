@@ -12,6 +12,8 @@ the free-space lower bound; C: lane spacing; D: coarse then refine).
 import numpy as np
 import pandas as pd
 
+from emc_forbidden_ranges import forbidden_ranges, lreq_by_direction
+
 from thin_route_cells import free_space_loss_db, lane_space_route_cells, refine_route_cells
 
 TYPES = ["magnetron", "solid_state"]
@@ -100,3 +102,49 @@ def nexrad_limits(sites, K, pathloss_fn, dg_fn, lreq, f_nexrad_mhz, reliability_
                          n_computed=len(store),
                          status="evaluated" if store else "no route cells within the radius"))
     return pd.DataFrame(lim), pd.DataFrame(info)
+
+
+def nexrad_limits_rev2(sites, K, pathloss_fn, dg_fn, lreq, f_nexrad_mhz, reliability_pct=(50, 20, 10), method="ACD",
+                       probe_n=20, var_margin_db=10.0, lane_spacing_km=10.0, refine_margin_db=3.0, itm_f_mhz=3050.0,
+                       directions=("NEXRAD to ship",)):
+    """Twin of emc_nexrad_limits_rev2.m: limits per direction and combined, cells refined around the
+    smallest metric of each type and percentage (so they don't depend on lreq). Returns (Lim, Paths)."""
+    X = lreq_by_direction(lreq, TYPES, directions, f_nexrad_mhz)
+    cols = [f"m_{t}_{r}" for t in TYPES for r in range(1, len(reliability_pct) + 1)]
+    rows, paths = [], []
+    for _, site in sites.iterrows():
+        Ks = K[K.site_id.astype(str) == str(site.site_id)].reset_index(drop=True)
+        if Ks.empty:
+            continue
+        store = {}
+
+        def compute(T):
+            todo = T[~T.cell_id.isin(list(store))]
+            if len(todo):
+                L, el = pathloss_fn(site, todo)
+                L = np.asarray(L, float)
+                if (L - free_space_loss_db(todo.distance_km.to_numpy(), itm_f_mhz)[:, None] < -var_margin_db).any():
+                    raise ValueError(f"site {site.site_id}: ITM loss more than {var_margin_db} dB below free space")
+                dg = np.asarray(dg_fn(el[:, 0], el[:, 1]), float)
+                m = np.concatenate([L - dg[:, [t]] for t in range(len(TYPES))], axis=1)
+                for c, d, v in zip(todo.cell_id, todo.distance_km, m):
+                    store[c] = (d, *v)
+            return pd.DataFrame([store[c] for c in T.cell_id], columns=["distance_km"] + cols)
+
+        if method == "full":
+            compute(Ks)
+        else:
+            probe = Ks.sort_values("distance_km", kind="stable").head(probe_n)
+            thr = compute(probe)[cols].min().max()
+            lb = free_space_loss_db(Ks.distance_km.to_numpy(), itm_f_mhz) - var_margin_db
+            KA = Ks[(lb < thr) | Ks.cell_id.isin(probe.cell_id)].reset_index(drop=True)
+            if method == "A":
+                compute(KA)
+            else:
+                coarse = lane_space_route_cells(KA, lane_spacing_km) if method == "ACD" else KA
+                for c in cols:
+                    refine_route_cells(KA, coarse, lambda T, c=c: compute(T)[c].to_numpy(), refine_margin_db)
+        St = pd.DataFrame([(site.site_id, k, *v) for k, v in store.items()], columns=["site_id", "cell_id", "distance_km"] + cols)
+        paths.append(St)
+        rows += forbidden_ranges(site.site_id, St, X, TYPES, directions, f_nexrad_mhz, reliability_pct)
+    return pd.DataFrame(rows), (pd.concat(paths, ignore_index=True) if paths else pd.DataFrame())
