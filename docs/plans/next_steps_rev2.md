@@ -9,6 +9,18 @@ except where noted) and works alongside
 `docs/plans/technical_review_plan_2026_11_14.md` (Nick's review plan, here
 called workstream V).
 
+## Status, December 22
+
+- Both interference directions in the NEXRAD channel limits:
+  `emc_nexrad_limits_rev2.m`, `emc_limits_from_paths_rev2.m`,
+  `emc_lreq_fixed_ship_rev2.m`, `emc_forbidden_ranges_rev1.m`,
+  `emc_lreq_by_direction_rev1.m`, with Python twins and tests.
+- Radar No. 3B corrected in `data/emc/radar_modes_rev2.csv` (200 W; 15 and
+  20 MHz; spectrum from the published 3 dB and 20 dB bandwidths,
+  `emc_emission_bw_rev1.m`). `radar_modes_rev1.csv` is unchanged, so the EMC
+  paper's numbers reproduce. Open: Nick's confirmation of 200 W, then a rerun
+  of the EMC paper's solid-state ship-to-NEXRAD distances.
+
 ## Status, December 19
 
 - Built, red-team reviewed (eight findings, all fixed) and merged to `main`:

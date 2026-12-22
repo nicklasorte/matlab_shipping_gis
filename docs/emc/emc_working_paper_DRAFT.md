@@ -4,6 +4,8 @@ Nov 22, 2026 · @Nick LaSorte
 
 **DRAFT//PRE-DECISIONAL**
 
+**Correction pending, December 22, 2026.** Every ship-to-NEXRAD distance for the solid-state radar in this paper uses inputs that are probably wrong. The paper uses a 170 kW peak power, as Table 1 of Rec. ITU-R M.1460-2 prints it for Radar No. 3B; page 20 of the same Recommendation describes that radar as 200 W peak, 170 W minimum. The paper also uses a 3 MHz transmit bandwidth, which belongs to Radar No. 3C; Table 1 gives No. 3B 15 MHz (short range) and 20 MHz (long range). Together they overstate the co-channel required loss of the longest pulse into NEXRAD by 37.5 dB. The corrected modes are in `data/emc/radar_modes_rev2.csv`; the distances here haven't been rerun. NEXRAD into the ship radar and the magnetron results don't use these values.
+
 ## 1. Purpose and scope
 
 This paper finds how far a NEXRAD weather radar (WSR-88D) and a shipborne S-band radar must be apart before neither interferes with the other, on the same frequency and at frequency offsets. It is a companion to the large-ship routes and zones working paper, which shows where these ships operate.
