@@ -33,6 +33,17 @@ def emission(f, tau, rise, chirp=0.0):
     return p
 
 
+def emission_bw(f, b3, b20, slope=30.0):
+    """Twin of emc_emission_bw_rev1.m: 0 dB to b3/2, linear in dB to 20 dB at b20/2, then slope dB per decade."""
+    if not 0 < b3 < b20:
+        raise ValueError("emc:bandwidth: the 20 dB bandwidth must exceed the 3 dB bandwidth")
+    a = np.abs(f)
+    q = np.interp(a, [b3 / 2, b20 / 2], [0.0, 20.0])
+    out = a > b20 / 2
+    q[out] = 20 + slope * np.log10(2 * a[out] / b20)
+    return 10 ** (-q / 10)
+
+
 def sel_nexrad(f, tau, bpf):
     af = np.abs(f)
     with np.errstate(divide="ignore"):

@@ -12,7 +12,7 @@ import os
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 
 
-def load():
+def load(modes_csv="radar_modes_rev1.csv"):
     P = {}
     with open(os.path.join(ROOT, "data", "emc", "radar_params_rev1.csv")) as f:
         for r in csv.DictReader(f):
@@ -20,7 +20,7 @@ def load():
             if not lo <= v <= hi:
                 raise ValueError(f"emc:outOfRange {r['system']}.{r['parameter']}")
             P.setdefault(r["system"], {})[r["parameter"]] = v
-    with open(os.path.join(ROOT, "data", "emc", "radar_modes_rev1.csv")) as f:
+    with open(os.path.join(ROOT, "data", "emc", modes_csv)) as f:
         modes = [dict(r) for r in csv.DictReader(f)]
     for m in modes:
         for k in ("pulse_us", "prf_hz", "peak_kw", "gain_dbi", "if_mhz", "nf_db", "tx_bw_mhz", "otr_k"):

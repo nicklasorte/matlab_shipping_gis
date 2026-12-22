@@ -10,7 +10,9 @@ function T = emc_lreq_fixed_ship_rev2(f_nexrad_mhz, f_ship_mhz, opts)
 %   NEXRAD (rev1 used the channel for both). An optional field
 %   P.ship.solid_state_rise_us gives the solid-state radar's pulses a rise
 %   time (us; none is published, so 0 when the field is absent, which is
-%   the strict case: 20 dB per decade at every offset). OFR per Rec. ITU-R SM.337-6 (emc_ofr_rev1,
+%   the strict case: 20 dB per decade at every offset). A mode with a
+%   tx_b20_mhz value (radar_modes_rev2.csv) takes its spectrum from its
+%   published 3 dB and 20 dB bandwidths instead (emc_emission_bw_rev1). OFR per Rec. ITU-R SM.337-6 (emc_ofr_rev1,
 %   600 MHz span). Every ship mode sits on f_ship_mhz, which must be inside
 %   each mode's published tuning range (and on a channel center for a
 %   stepped mode), or the call stops.
@@ -72,6 +74,9 @@ for j = 1:2
         rise = P.magnetron.rise_us;
         if modes.system(m) == "solid_state", rise = ss_rise; end
         p_m = @(f) emc_emission_rev1(f, modes.pulse_us(m), rise, chirp);
+        if any(modes.Properties.VariableNames == "tx_b20_mhz") && isfinite(modes.tx_b20_mhz(m))
+            p_m = @(f) emc_emission_bw_rev1(f, modes.tx_bw_mhz(m), modes.tx_b20_mhz(m));
+        end
         h_m = @(f) emc_selectivity_rev1(f, "ship", if_mhz=modes.if_mhz(m), floor_db=P.ship.if_floor_db, poles=P.ship.if_poles);
         r = r + 1; ofr(r, :) = emc_ofr_rev1(df_u, p_m, h_nx, span_mhz=600);
         r = r + 1; ofr(r, :) = emc_ofr_rev1(df_u, p_nx, h_m, span_mhz=600);

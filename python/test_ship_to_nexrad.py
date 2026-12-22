@@ -120,18 +120,18 @@ def test_largest_mode_of_each_type():
 
 
 def two_type_laydown():
-    # One azimuth bin east (magnetron worst), one west (solid state worst), lane cells every 5 km; the worst
+    # One azimuth bin east (magnetron worst), one west (solid state worst), one north (50 dB more loss), lane cells every 5 km; the worst
     # solid-state cell (60 km west) is hidden between coarse cells and 2 dB below its neighbors.
-    d = np.tile(np.arange(50, 126, 5.0), 2)
-    az = np.repeat([90.0, 270.0], 16)
-    lon, lat, _ = GEOD.fwd([-80.0] * 32, [30.0] * 32, az, d * 1000)
+    d = np.tile(np.arange(50, 126, 5.0), 3)
+    az = np.repeat([90.0, 270.0, 0.0], 16)
+    lon, lat, _ = GEOD.fwd([-80.0] * 48, [30.0] * 48, az, d * 1000)
     S = pd.DataFrame({"site_id": ["s1"], "lat": [30.0], "lon": [-80.0]})
-    K = pd.DataFrame({"site_id": "s1", "cell_id": np.arange(1, 33), "lat": lat, "lon": lon, "distance_km": d,
+    K = pd.DataFrame({"site_id": "s1", "cell_id": np.arange(1, 49), "lat": lat, "lon": lon, "distance_km": d,
                       "az_bin": az.astype(int), "n_cells": 1.0})
     west60 = 16 + 3
 
     def pl(s, T):
-        L = np.full((len(T), 3), 200.0)
+        L = np.repeat(np.where(T.az_bin == 0, 250.0, 200.0)[:, None], 3, 1)
         L[(T.cell_id == west60).to_numpy()] = 198
         return L, np.c_[(T.az_bin == 90).to_numpy(float), np.zeros(len(T))]
     return S, K, pl, lambda a, b: np.c_[np.where(a > 0, -10.0, -30.0), np.where(a > 0, -30.0, -10.0)], west60

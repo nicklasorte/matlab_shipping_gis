@@ -53,10 +53,12 @@ def lreq_fixed_ship(f_nx, f_ship, nexrad_in="pulsed", ship_in=None):
     return rows
 
 
-def lreq_fixed_ship_rev2(f_nx, f_ship, nexrad_in="pulsed", ship_in=None, ship_params=None):
+def lreq_fixed_ship_rev2(f_nx, f_ship, nexrad_in="pulsed", ship_in=None, ship_params=None,
+                         modes_csv="radar_modes_rev1.csv"):
     """Twin of emc_lreq_fixed_ship_rev2.m: ship to NEXRAD rows use the NEXRAD gain at the ship
-    frequency; ship_params overrides P["ship"] values (if_poles, if_floor_db, solid_state_rise_us)."""
-    P, modes = lb.load()
+    frequency; ship_params overrides P["ship"] values (if_poles, if_floor_db, solid_state_rise_us). modes_csv names
+    the ship mode table; a mode with a tx_b20_mhz value uses its published bandwidths."""
+    P, modes = lb.load(modes_csv)
     P = copy.deepcopy(P)
     P["ship"].update(ship_params or {})
     nx = P["nexrad"]
@@ -76,7 +78,9 @@ def lreq_fixed_ship_rev2(f_nx, f_ship, nexrad_in="pulsed", ship_in=None, ship_pa
             chirp = m["tx_bw_mhz"] if m["otr_k"] == 10 else 0.0
             rise = P["magnetron"]["rise_us"] if m["system"] == "magnetron" else ss_rise
             Hs = fdr.sel_ship(f, m["if_mhz"], P["ship"]["if_floor_db"], P["ship"]["if_poles"])
-            ofr.append(fdr.ofr(df_u, fdr.emission(f, m["pulse_us"], rise, chirp), Hn, f.size))
+            b20 = m.get("tx_b20_mhz") or ""
+            Pm = fdr.emission_bw(f, m["tx_bw_mhz"], float(b20)) if b20 else fdr.emission(f, m["pulse_us"], rise, chirp)
+            ofr.append(fdr.ofr(df_u, Pm, Hn, f.size))
             ofr.append(fdr.ofr(df_u, Pn, Hs, f.size))
 
     def at(freq):
