@@ -145,3 +145,27 @@ C = emc_lreq_fixed_ship_rev2(f, 3050, ship_in_db=20);
 tc.verifyEqual(C.l_req_db(~fw), B.l_req_db(~fw), AbsTol=1e-12);
 tc.verifyEqual(C.l_req_db(fw), B.l_req_db(fw) - 26, AbsTol=1e-9);
 end
+
+function testEmissionFromPublishedBandwidths(tc)
+% 3 dB bandwidth 20 MHz, 20 dB bandwidth 22 MHz: 0 dB to 10 MHz, 10 dB at
+% 10.5, 20 dB at 11, then 30 dB per decade: 50 dB at 110 MHz.
+p = emc_emission_bw_rev1([0 10 10.5 -11 110], 20, 22);
+tc.verifyEqual(-10*log10(p), [0 0 10 20 50], AbsTol=1e-9);
+tc.verifyError(@() emc_emission_bw_rev1(0, 20, 20), "emc:bandwidth");
+end
+
+function testModesRev2SolidState(tc)
+% 170 kW -> 0.2 kW is -29.294 dB; on-tune rejection into the long-pulse
+% NEXRAD receiver grows by 10 log10(20/3) = 8.239 dB, so the co-channel
+% loss of mode 3B 33 falls 37.533 dB. NEXRAD to ship and the magnetrons
+% don't use either value and stay the same.
+d = fullfile(fileparts(mfilename("fullpath")), "data", "emc");
+[P, m2] = emc_params_rev1(fullfile(d, "radar_params_rev1.csv"), fullfile(d, "radar_modes_rev2.csv"));
+A = emc_lreq_fixed_ship_rev2([2800; 3050], 3050);
+B = emc_lreq_fixed_ship_rev2([2800; 3050], 3050, params={P, m2});
+s = A.direction == "NEXRAD to ship" | A.system == "magnetron";
+tc.verifyEqual(B.l_req_db(s), A.l_req_db(s), AbsTol=1e-9);
+k = A.interferer == "3B 33" & A.victim == "NEXRAD long" & A.f_nexrad_mhz == 3050;
+tc.verifyEqual(nnz(k), 1);
+tc.verifyEqual(B.l_req_db(k) - A.l_req_db(k), -37.533, AbsTol=1e-3);
+end
